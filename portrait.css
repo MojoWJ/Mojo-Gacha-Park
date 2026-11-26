@@ -44,3 +44,9 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden}body{display:grid;plac
 
 /* Smooth silhouette removes old poster fragments around the cap. */
 .girl-foreground{clip-path:url(#attendantMask)}
+
+/* Inline the small coin and explicitly restore its visible pre-turn state on phones. */
+#insertedCoin{z-index:6;overflow:visible}
+#insertedCoin .knob-coin{left:15%;top:-10%;width:70%;height:40%;overflow:hidden;line-height:0}
+#insertedCoin .knob-coin img{position:static;display:block;width:100%;height:auto;max-width:none;visibility:visible}
+.portrait-scene[data-step=turn] #insertedCoin .knob-coin img{transform:translateY(0);opacity:1;animation:none}
