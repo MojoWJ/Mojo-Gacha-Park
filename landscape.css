@@ -1,0 +1,75 @@
+/* 16:9 landscape concept. The original game remains unchanged. */
+html,body{height:100%;overflow:hidden}body{height:100dvh;display:flex;flex-direction:column;background:#f5efe3}header{height:62px;min-height:62px;width:100%;max-width:none;padding:0 max(25px,env(safe-area-inset-left));background:#fbf8f0;border-bottom:1px solid #e5dacc}.brand{font-size:17px;letter-spacing:2px}.brand small{font-size:10px;letter-spacing:1.5px;color:#ab8b65}nav button{background:#fffdf7;border-color:#dfd4bf}.room-page{flex:1;width:100%;max-width:none;min-height:0;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}.room-viewport{border-radius:0;box-shadow:none;flex-shrink:0}.room{width:1600px;height:900px;background-image:url('assets/landscape-room-v11.png');background-size:100% 100%;background-position:center}.clean-floor,.room::after,.framed-gallery,.back-wall,.left-wall,.right-wall,.room-floor,.ceiling-edge{display:none}.wall-title{left:566px;top:220px;width:468px;height:84px}.machine-position{left:510px;top:160px;transform:scale(.78)}.sign-position{left:915px;top:285px;transform:scale(.86)}.mascot-position{left:265px;top:322px;width:178px;height:238px}.counter-menu-display{left:330px;top:356px;width:77px;height:108px}.counter-cake{left:395px;top:406px;width:82px;height:72px}.rabbit-cashier{left:1164px;top:324px;width:164px;height:auto;aspect-ratio:1309/1201;clip-path:inset(0 0 25px 0)}.counter-register{left:1270px;top:409px;width:66px;height:65px}.counter-top-surface{left:185px;top:449px;width:1230px;height:25px}.staff-station{left:1305px;top:390px;width:210px;height:330px}.staff-coin-label{left:auto;right:-15px;width:260px;font-size:24px;bottom:calc(100% + 18px)}.staff-ground-shadow{left:40px;right:20px}footer{height:23px;min-height:23px;padding:3px 20px;margin:0;max-width:none;border:0;background:#fbf8f0;display:flex;justify-content:flex-end;font-size:9px;color:#9c8a70;letter-spacing:.6px}.orientation-note{display:none}.scene-touch-target{position:absolute;width:48px;height:48px;background:transparent;border:0;padding:0;z-index:10;transform:translate(-50%,-50%);touch-action:manipulation}.scene-touch-target:focus-visible{outline:2px solid #c89953;border-radius:50%}#hatchTouch{display:none}#reveal{max-height:92dvh;width:690px;padding:24px}#revealContent>small{font-size:9px}.prize-art{margin:12px auto}.gallery-head h2{margin:6px 0}.gallery-sub{margin:8px 0}#gallery{max-height:92dvh}
+@media (orientation:landscape) and (max-height:600px){header{height:42px;min-height:42px;padding:0 max(14px,env(safe-area-inset-left))}.brand{font-size:13px;letter-spacing:1px}.brand small{display:inline;font-size:8px;margin-left:8px}nav{gap:8px}nav button{padding:6px 11px;font-size:10px}footer{height:17px;min-height:17px;font-size:8px;padding:2px 15px}.staff-coin-label{font-size:36px;width:350px;right:-20px;padding:12px 18px;border-radius:30px;line-height:1.4}#reveal{padding:15px 30px;width:620px}#revealContent h2{font-size:20px;margin:5px 0}#revealContent p{font-size:10px;line-height:1.55;margin:6px 0}.prize-art{width:85%;max-height:125px;margin:5px auto}#reveal .primary{padding:9px 20px;min-width:190px}.badge{padding:3px 10px}#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card{padding:20px 8px 8px}.card h3{font-size:10px}}
+@media(orientation:portrait){.orientation-note{display:block;text-align:center;padding:14px 10px;background:#ede4d4;color:#8b714d;font-size:12px}.room-page{align-items:center}.brand{font-size:13px}.brand small{display:none}header{padding:0 14px}nav button{font-size:10px}.staff-coin-label{font-size:36px;width:350px;right:-20px}}
+/* Align layers to the generated wide counter and sign panel. */
+.wall-title{top:265px;height:68px}.counter-top-surface{top:493px;height:28px}.rabbit-cashier{top:370px}.counter-register{top:456px}.counter-menu-display{top:391px;height:120px}.counter-cake{top:445px}.sign-position{top:390px;transform:scale(.65)}
+/* Second layout pass: higher shop fascia, grounded Bubu, closer play objects. */
+.wall-title{top:170px}.machine-position{left:550px}.sign-position{left:870px}.mascot-position{left:150px;top:415px}.staff-station{left:1070px;top:535px;width:210px;height:330px}.staff-coin-label{left:-215px;right:auto;width:300px;font-size:24px}.staff-coin-label:after{right:24px}@media(orientation:landscape) and (max-height:600px){.staff-coin-label{left:-255px;right:auto;width:340px;font-size:32px}}@media(orientation:portrait){.staff-coin-label{left:-255px;right:auto;width:340px;font-size:32px}}
+.room{background-image:url('assets/landscape-room-v11.png')}
+/* Third pass: single high fruit/sign row and refined counter furniture. */
+.wall-title{left:590px;top:86px;width:420px;height:98px}.counter-menu-display{left:390px;top:325px;width:108px;height:152px}.counter-cake{left:535px}.counter-top-surface{left:250px;width:1100px}.staff-station{left:1050px;top:490px;width:285px;height:380px}
+.room{background-image:url('assets/landscape-room-v11.png')}.wall-title{top:100px;height:88px}
+/* Fourth pass: proportional raised menu and clearer foreground interactions. */
+.counter-menu-display{top:270px;width:108px;height:auto;aspect-ratio:1088/1445}.counter-menu-display img{width:100%;height:auto;object-fit:contain}.counter-cake{left:508px;width:64px}.machine-position{top:185px}.staff-coin-label{bottom:calc(100% + 110px)}
+
+/* Balanced spacing beside the machine; speech stays beyond its right edge. */
+.mascot-position{left:333px}
+.staff-coin-label{left:-190px;right:auto;width:300px}
+
+/* Bring Bubu forward to the marked floor line, retaining balanced horizontal spacing. */
+.mascot-position{top:480px}
+
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Enlarge Bubu uniformly by 25% around its horizontal center. */
+.mascot-position{left:310.75px;top:460px;width:222.5px;height:297.5px}
+
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Refine the apple mouth and continuous strawberry base. */
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* White gift with red ribbon scattered on the left foreground floor. */
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Raise the balloons and remove the brown strip behind them. */
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Symmetrical wood arch: crossbar concealed behind the awning. */
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Four flat illustrated fruits matched to the supplied artwork. */
+.room{background-image:url('assets/landscape-room-v11.png')}
+
+/* Quiet footer entry and a readable, scrollable artwork disclosure. */
+footer{justify-content:space-between;align-items:center}
+.work-notes-link{padding:0 5px;background:transparent;color:#756853;font-size:10px;line-height:18px;text-decoration:underline;text-decoration-color:#b6a78c;text-underline-offset:3px;min-width:52px;min-height:18px}
+.work-notes-link:hover{color:#354c53}
+#workNotes{width:min(620px,calc(100vw - 32px));max-height:84dvh;padding:0;border:1px solid #dfd2b9;border-radius:18px;background:#fffaf1;color:#42515a;box-shadow:0 18px 70px #30251c33;overflow-y:auto;overscroll-behavior:contain;text-align:left}
+#workNotes::backdrop{background:#28323c88}
+.work-notes-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 24px 12px;background:#fffaf1;border-bottom:1px solid #e9dfce}
+.work-notes-head h2{margin:0;font-size:21px;color:#354c53}
+.work-notes-close{display:grid;place-items:center;flex-shrink:0;width:38px;height:38px;padding:0;border-radius:50%;background:#f0e9dc;color:#5b645f;font-size:26px;line-height:1}
+.work-notes-body{padding:8px 24px 24px;font-size:13px;line-height:1.9}
+.work-notes-body h3{margin:20px 0 6px;font-size:14px;color:#354c53}
+.work-notes-body p{margin:8px 0}
+.work-notes-intro{color:#7b6e58}
+@media(orientation:landscape) and (max-height:600px){.work-notes-link{font-size:9px;line-height:17px;min-height:17px}.work-notes-head{padding:10px 20px 8px}.work-notes-head h2{font-size:18px}.work-notes-body{padding:6px 20px 18px;font-size:12px}#workNotes{max-height:88dvh}}
+
+/* Keep the disclosure entry visible beside the collection button. */
+header nav .work-notes-link{padding:7px 10px;border:1px solid #dfd4bf;border-radius:18px;background:#fffdf7;color:#756853;font-size:11px;line-height:1.4;text-decoration:none;min-height:30px;white-space:nowrap}
+@media(orientation:landscape) and (max-height:600px){header nav .work-notes-link{padding:6px 8px;font-size:10px;min-height:27px}}
+
+/* Menus live inside the visible room, without a separate header or footer. */
+.room-toolbar{position:absolute;top:max(10px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:20;display:flex;align-items:center;gap:7px}
+.room-toolbar button{padding:7px 11px;border:1px solid #d9c9af;border-radius:20px;background:#fffaf1ed;color:#53616a;font-size:11px;line-height:1.4;min-height:31px;box-shadow:0 2px 7px #7d5a2220;white-space:nowrap}
+.room-toolbar .work-notes-link{font-size:11px;text-decoration:none;min-width:0}
+.room-toolbar #soundBtn{width:32px;padding:6px}
+.room-toolbar #galleryBtn b{padding-left:7px;font-size:10px}
+.save-warning[hidden]{display:none}
+.save-warning:not([hidden]){position:fixed;bottom:10px;left:50%;transform:translateX(-50%);z-index:30;margin:0;padding:7px 14px;border-radius:18px;background:#fffaf1ed;color:#756853;font-size:11px;box-shadow:0 2px 10px #7d5a2220}
+@media(orientation:landscape) and (max-height:600px){.room-toolbar{top:7px;right:max(9px,env(safe-area-inset-right));gap:5px}.room-toolbar button,.room-toolbar .work-notes-link{font-size:10px;padding:6px 9px;min-height:28px}.room-toolbar #soundBtn{width:28px}.room-toolbar #galleryBtn b{font-size:9px;padding-left:5px}}
+
+/* Match each floor letter color to the wall logo. */
+.room{background-image:url('assets/landscape-room-v11.png')}
