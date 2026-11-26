@@ -36,7 +36,7 @@ tip.onclick=()=>{if(step==='coin')$('pickCoin').click();else if(step==='capsule'
 window.animatePortraitTurn=()=>{$('visualKnob').animate([{transform:'rotate(0deg)'},{transform:'rotate(360deg)'}],{duration:1000,easing:'ease-in-out'});};
 $('viewPoster').onclick=()=>$('posterDialog').showModal();$('closePoster').onclick=()=>$('posterDialog').close();
 $('posterDialog').addEventListener('click',e=>{if(e.target!==$('posterDialog'))return;const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();});
-function capsuleTag(p){return `<span class="tag-card" style="--tag-color:${p.color};--tag-accent:${p.accent}"><b>STAYREAL</b><i>NAME · PHONE</i></span>`;}
+function capsuleTag(p){return `<span class="tag-card" style="--tag-color:${p.color};--tag-accent:${p.accent}"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58 Q50 68 100 58 L100 100 Q50 110 0 100Z" fill="#fff5"/><path d="M4 61 Q50 70 96 61 M4 97 Q50 106 96 97" fill="none" stroke="#59626455" stroke-width="1" stroke-dasharray="2 2"/><text x="50" y="41" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" fill="${p.accent}" font-family="Arial,sans-serif" font-size="26" font-weight="900">STAYREAL</text><path d="M5 10 Q50 0 95 10 M5 130 Q50 139 95 130" fill="none" stroke="#0002" stroke-width="4"/></svg></span>`;}
 window.addEventListener('DOMContentLoaded',()=>{
  const chamber=$('ballChamber');
  for(let i=0;i<26;i++){
