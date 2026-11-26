@@ -73,3 +73,16 @@ header nav .work-notes-link{padding:7px 10px;border:1px solid #dfd4bf;border-rad
 
 /* Match each floor letter color to the wall logo. */
 .room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* One nearby instruction at a time, at native readable phone size. */
+.staff-coin-label{display:none!important}
+.nearby-guide{position:absolute;z-index:22;transform:translateY(-50%);padding:8px 12px;border:1px solid #cdbb94;border-radius:18px;background:#fffaf0f5;color:#435c66;font-size:12px;font-weight:650;line-height:1.35;white-space:nowrap;box-shadow:0 2px 8px #73572a26;touch-action:manipulation;min-height:34px}
+.nearby-guide:before{content:'';position:absolute;left:-6px;top:calc(50% - 5px);width:9px;height:9px;background:#fffaf0;border-left:1px solid #cdbb94;border-bottom:1px solid #cdbb94;transform:rotate(45deg)}
+.nearby-guide.at-coin{transform:translate(-50%,-100%)}
+.nearby-guide.at-coin:before{left:calc(50% - 5px);top:auto;bottom:-6px;transform:rotate(-45deg)}
+.nearby-guide:disabled{opacity:1;cursor:wait}
+.guide-halo{position:absolute;z-index:21;width:38px;height:38px;border:2px solid #f28a24;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);animation:guide-pulse 1.6s ease-out infinite;box-shadow:0 0 9px #ffac55}
+.guide-halo[hidden]{display:none}
+.first-play-tip{position:absolute;top:48px;left:50%;transform:translateX(-50%);z-index:23;margin:0;padding:9px 15px;border-radius:20px;background:#fffaf0ed;color:#63583e;font-size:12px;white-space:nowrap;box-shadow:0 2px 12px #73572a20;pointer-events:none}
+@keyframes guide-pulse{0%,100%{box-shadow:0 0 0 0 #f28a2480}65%{box-shadow:0 0 0 9px #f28a2400}}
+@media(prefers-reduced-motion:reduce){.guide-halo{animation:none}}
