@@ -1,0 +1,56 @@
+html,body{margin:0;width:100%;height:100%;overflow:hidden}body{display:grid;place-items:center;background:#f7e2c6}.portrait-scene{position:relative;width:min(100vw,56.25dvh);height:min(177.7778vw,100dvh);background:url('assets/portrait-idle-v2.webp') center/100% 100% no-repeat;overflow:hidden;isolation:isolate;padding:0;min-height:0;max-width:none;display:block;margin:0}.offering-pose{position:absolute;inset:0;background:url('assets/portrait-offer-v2.webp') center/100% 100%;pointer-events:none;display:none}.portrait-scene[data-step=coin] .offering-pose{display:block}.room-toolbar{top:2.5%;right:3%;gap:5px}.room-toolbar button,.room-toolbar .work-notes-link{font-size:clamp(9px,2.6vw,13px);padding:6px 9px;min-height:30px;background:#fff1e0f2}.room-toolbar #soundBtn{display:none}.room-toolbar #galleryBtn b{font-size:9px}.scene-hit{position:absolute;z-index:5;background:transparent;border:0;padding:0;min-width:44px;min-height:44px;touch-action:manipulation}.scene-hit:disabled{cursor:default}.scene-hit:focus-visible{outline:2px solid #ef8a26;border-radius:10px}#pickCoin{left:55%;top:57%;width:19%;height:12%}#turnCoin{left:29%;top:58%;width:14%;height:9%}#takeCapsule{left:30%;top:73.5%;width:14%;height:8.5%}#viewPoster{left:66%;top:32.5%;width:30%;height:17%}#takeCapsule[hidden]{display:none}.step-tip{position:absolute;z-index:7;max-width:53%;padding:7px 9px;border:1.5px solid #ed8b28;border-radius:20px;background:#fff9eef5;color:#354d59;font-size:clamp(11px,3vw,15px);font-weight:650;line-height:1.35;white-space:nowrap;box-shadow:0 2px 6px #70502a18;transform:translateY(-50%)}.step-tip:disabled{opacity:1}.step-halo{position:absolute;z-index:4;width:30px;height:30px;border:2px solid #f28a24;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;animation:pulse-orange 1.6s infinite}.step-halo[hidden]{display:none}@keyframes pulse-orange{65%{box-shadow:0 0 0 8px #f28a2400}0%,100%{box-shadow:0 0 0 0 #f28a2470}}
+#visualKnob{position:absolute;left:32%;top:59.7%;width:8.3%;height:5.1%;background:url('assets/portrait-idle-v2.webp') 34.9% 62.9%/1204.82% 1960.78%;border-radius:5px;pointer-events:none;z-index:2}
+#capsuleMotion{position:absolute;left:33%;top:74.8%;width:7%;aspect-ratio:1;border:1px solid #c0c9c9;border-radius:50%;background:radial-gradient(circle at 30% 20%,#fff9,transparent 60%),linear-gradient(#ffffff30 48%,#eee 50%);box-shadow:0 2px 4px #3333;display:none;z-index:3;pointer-events:none}.portrait-scene[data-step=capsule] #capsuleMotion{display:block;animation:capsule-fall .6s ease-out}.portrait-scene[data-step=waiting] #rollingBalls{display:block}#rollingBalls{display:none;position:absolute;left:19%;top:47%;width:35%;height:6%;border-bottom:4px dashed #fff9;border-radius:50%;animation:stir .25s alternate infinite;pointer-events:none}@keyframes stir{to{transform:translateY(-5px) rotate(7deg)}}@keyframes capsule-fall{0%{transform:translateY(-180%);opacity:0}65%{transform:translateY(8%);opacity:1}85%{transform:translateY(-13%)}100%{transform:translateY(0)}}
+#reveal,#gallery{width:min(94vw,560px);max-height:92dvh;padding:22px 16px}#reveal .prize-art{width:100%;height:auto;aspect-ratio:3/1;max-height:none;margin:18px auto}#revealContent h2{font-size:23px}#revealContent p{font-size:12px;line-height:1.7}#reveal .primary{min-width:190px;padding:13px 18px}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:auto!important}#workNotes{width:min(94vw,600px);max-height:88dvh}.save-warning{max-width:90vw}.card h3{font-size:12px}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+
+/* Speech-bubble pointers replace the circular markers. */
+.step-arrow{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;overflow:visible}.step-arrow[hidden]{display:none}.step-arrow path{fill:#fff9ee;stroke:#ed8b28;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+
+/* Transparent/white capsules with colored rolled luggage tags. */
+.offering-pose{clip-path:polygon(59% 49%,84% 49%,84% 87%,55% 87%,55% 59%,59% 58%)}
+#ballChamber{position:absolute;left:12.5%;top:28.5%;width:48.5%;height:26.2%;clip-path:ellipse(50% 50% at 50% 50%);pointer-events:none;z-index:2}
+.portrait-ball{position:absolute;width:18%;aspect-ratio:1;border-radius:50%;border:1px solid #c5d2d59c;background:radial-gradient(ellipse at 25% 15%,#fff9,transparent 55%);transform:rotate(var(--spin));box-shadow:inset -2px -2px 5px #637b7b22,0 1px 2px #3737372b;overflow:hidden}
+.portrait-ball:after,#capsuleMotion:after{content:'';position:absolute;inset:48% 0 0;background:linear-gradient(110deg,#fff,#e4e8e6);border-top:1px solid #ccd3d2;border-radius:0 0 50% 50%;z-index:2}
+.portrait-ball:before,#capsuleMotion:before{content:'';position:absolute;left:13%;top:10%;width:30%;height:13%;border-radius:50%;background:#fffa;transform:rotate(-30deg);z-index:3}
+.tag-card{position:absolute;left:25%;top:15%;width:52%;height:70%;border-radius:24%/12%;background:var(--tag-color);color:var(--tag-accent);border:1px solid #5552;box-shadow:inset 3px 0 4px #fff5,inset -3px 0 3px #0003;overflow:hidden;transform:rotate(-18deg);display:flex;flex-direction:column;justify-content:center;text-align:center}
+.tag-card b{font-size:clamp(3px,.8vw,7px);font-weight:950;white-space:nowrap;letter-spacing:-.5px}.tag-card i{font:normal 3px sans-serif;background:#fff5;padding:2px 0;color:#555}
+.portrait-scene[data-step=waiting] .portrait-ball{animation:balls-tumble .22s ease-in-out alternate infinite;animation-delay:var(--delay)}
+@keyframes balls-tumble{to{transform:translate(var(--shift),-9px) rotate(calc(var(--spin) + 30deg))}}
+#capsuleMotion{width:7.8%;left:32.6%;top:74.7%;overflow:hidden;background:radial-gradient(circle at 28% 15%,#fff9,transparent 60%);box-shadow:inset -2px -2px 5px #6e818244,0 2px 4px #3334}
+#visualKnob{left:32.84%;top:60.29%;width:6.9%;height:4.07%;background-position:35.27% 62.85%;background-size:1449.28% 2457%;border-radius:0;clip-path:polygon(20% 0,80% 0,100% 24%,100% 80%,78% 100%,20% 100%,0 78%,0 22%);overflow:visible;z-index:3}
+.knob-coin{display:none;position:absolute;left:25%;top:0;width:50%;height:33%;overflow:hidden;z-index:2}.knob-coin img{display:block;width:100%;height:auto}
+.portrait-scene[data-step=turn] .knob-coin,.portrait-scene[data-step=waiting] .knob-coin{display:block}
+.step-tip{font-size:clamp(10px,2.8vw,14px);border-radius:18px;padding:6px 9px}.step-arrow path{stroke-width:1.5}
+
+/* Only the narrow silver wave handle turns; bezel, plate and coin stay fixed. */
+#knobRecess{position:absolute;left:33.3%;top:61.9%;width:4.8%;height:1.25%;background:linear-gradient(165deg,#bda89b,#9e8576 48%,#c4aa97);border-radius:45%;z-index:2;pointer-events:none}
+#visualKnob{clip-path:polygon(6% 54%,24% 49%,34% 43%,45% 44%,58% 51%,73% 51%,80% 47%,80% 60%,67% 65%,53% 61%,40% 56%,29% 57%,18% 62%,6% 65%);transform-origin:44% 54%;z-index:3}
+#insertedCoin{position:absolute;left:32.84%;top:60.29%;width:6.9%;height:4.07%;pointer-events:none;z-index:4}
+
+/* The inserted coin slides into the slot as the handle turns. */
+.portrait-scene[data-step=waiting] #insertedCoin .knob-coin img{animation:coin-enter-slot .65s .08s ease-in forwards;transform-origin:center bottom}
+@keyframes coin-enter-slot{0%{transform:translateY(0);opacity:1}80%{opacity:1}100%{transform:translateY(105%);opacity:0}}
+@media(prefers-reduced-motion:reduce){.portrait-scene[data-step=waiting] #insertedCoin .knob-coin img{transform:translateY(105%);opacity:0}}
+
+/* Straight print artwork inside the existing silver frame, behind the attendant. */
+.flat-poster-art{position:absolute;left:66.1%;top:32.9%;width:30.2%;height:22.55%;object-fit:fill;z-index:1;clip-path:polygon(0 0,100% 0,100% 100%,60% 100%,57% 92%,51% 85%,42% 80%,30% 76%,19% 77%,9% 80%,0 88%);pointer-events:none}
+.offering-pose{z-index:2}
+.flat-poster-art{z-index:2}.offering-pose{z-index:1}
+
+/* Restore the attendant above the complete poster, including her hat and hair. */
+.flat-poster-art{clip-path:none;z-index:2}
+.girl-foreground{position:absolute;inset:0;background:url('assets/portrait-idle-v2.webp') center/100% 100%;z-index:3;pointer-events:none;clip-path:polygon(60% 54%,60% 52.5%,62% 51%,65% 50%,68% 49.4%,72% 49.3%,75% 49.8%,77.5% 51%,79% 52.5%,80% 54.5%,80% 56.5%,82% 59%,83% 64%,84% 87%,55% 87%,55% 59%,58% 57%)}
+.portrait-scene[data-step=coin] .girl-foreground{background-image:url('assets/portrait-offer-v2.webp')}
+
+/* Smooth silhouette removes old poster fragments around the cap. */
+.girl-foreground{clip-path:url(#attendantMask)}
+
+/* Inline the small coin and explicitly restore its visible pre-turn state on phones. */
+#insertedCoin{z-index:6;overflow:visible}
+#insertedCoin .knob-coin{left:15%;top:-10%;width:70%;height:40%;overflow:hidden;line-height:0}
+#insertedCoin .knob-coin img{position:static;display:block;width:100%;height:auto;max-width:none;visibility:visible}
+.portrait-scene[data-step=turn] #insertedCoin .knob-coin img{transform:translateY(0);opacity:1;animation:none}
+
+/* Lettering scales with the rolled tag itself, identically on phone and desktop. */
+.tag-card{left:21%;top:10%;width:58%;height:76%;border-radius:18%/7%;display:block;box-shadow:inset 3px 0 4px #fff5,inset -3px 0 3px #0003}
+.tag-card svg{display:block;width:100%;height:100%;overflow:visible}
