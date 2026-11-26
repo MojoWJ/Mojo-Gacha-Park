@@ -7,7 +7,7 @@ window.PRIZES = [
     "accent": "#303030",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/yellow.png"
+    "image": "assets/tag-reveals/yellow.webp"
   },
   {
     "id": "mojo-02",
@@ -16,7 +16,7 @@ window.PRIZES = [
     "accent": "#5baee1",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/red.png"
+    "image": "assets/tag-reveals/red.webp"
   },
   {
     "id": "mojo-03",
@@ -25,7 +25,7 @@ window.PRIZES = [
     "accent": "#d1e943",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/purple.png"
+    "image": "assets/tag-reveals/purple.webp"
   },
   {
     "id": "mojo-04",
@@ -34,7 +34,7 @@ window.PRIZES = [
     "accent": "#f36570",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/navy.png"
+    "image": "assets/tag-reveals/navy.webp"
   },
   {
     "id": "mojo-05",
@@ -43,7 +43,7 @@ window.PRIZES = [
     "accent": "#92ce62",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/orange.png"
+    "image": "assets/tag-reveals/orange.webp"
   },
   {
     "id": "mojo-06",
@@ -52,7 +52,7 @@ window.PRIZES = [
     "accent": "#ed8ca8",
     "weight": 1,
     "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
-    "image": "assets/tag-reveals/white.png"
+    "image": "assets/tag-reveals/white.webp"
   }
 ];
 window.prizeArt = p => `<img src="${p.image}" alt="${p.name}行李牌A面和B面展示图" style="width:100%;height:100%;object-fit:contain">`;

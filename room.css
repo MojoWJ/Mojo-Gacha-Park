@@ -13,7 +13,7 @@
 /* Five remaining framed posters with clear ceiling/title/machine spacing. */
 .wall-title{top:145px;left:210px;width:760px;height:110px;overflow:hidden}.wall-title img{position:absolute;left:0;top:50%;width:100%;height:auto;object-fit:contain;transform:translateY(-50%)}.framed-gallery{top:300px;left:127px;width:926px;flex-wrap:nowrap;gap:44px}.poster-frame{width:150px;height:201px}
 /* Reference exhibition shopfront and white illustrated floor. */
-.room{background:#f5efda url('assets/landscape-room-v11.png') center center/100% 100% no-repeat}.back-wall,.left-wall,.right-wall,.room-floor,.ceiling-edge,.framed-gallery{display:none}.wall-title{top:214px;left:320px;width:540px;height:86px}.machine-position{top:350px;left:205px;transform:scale(.98);transform-origin:top left}.sign-position{top:453px;left:690px;transform:scale(1.18);transform-origin:top left}
+.room{background:#f5efda url('assets/landscape-room-v11.webp') center center/100% 100% no-repeat}.back-wall,.left-wall,.right-wall,.room-floor,.ceiling-edge,.framed-gallery{display:none}.wall-title{top:214px;left:320px;width:540px;height:86px}.machine-position{top:350px;left:205px;transform:scale(.98);transform-origin:top left}.sign-position{top:453px;left:690px;transform:scale(1.18);transform-origin:top left}
 .wall-title{top:294px;left:390px;width:400px;height:78px}.machine-position{top:390px}.sign-position{top:500px}
 /* Move both objects toward the shop wall on the same floor depth. */
 .machine-position{top:315px;left:220px;transform:scale(.91)}.sign-position{top:425px;left:690px;transform:scale(1.08)}.wall-title{top:286px;left:390px;width:400px;height:90px}
@@ -33,7 +33,7 @@
 /* Restore the broad floor wordmark and sparse reference-style decorations. */
 .floor-lettering{top:248px;width:790px;height:220px;object-fit:fill;transform:translateX(-50%) perspective(900px) rotateX(22deg)}.floor-dot{box-shadow:none}.floor-gift{width:130px;height:88px;border-radius:9px;background:#d84734;transform:rotate(-24deg) skewX(10deg)}.floor-gift:before{left:50px;width:24px;background:#edb733}.floor-gift:after{top:31px;height:21px;background:#edb733}.gift-left{left:-47px;bottom:-17px}.gift-right{left:61%;right:auto;bottom:-58px;background:#d84734;transform:rotate(18deg) skewX(-8deg)}.gift-right:before,.gift-right:after{background:#edb733}
 /* Restore the complete reflective reference floor; move only its lettering. */
-.clean-floor{display:none}.room{background-image:url('assets/landscape-room-v11.png')}.machine-position{top:350px}.sign-position{top:450px}
+.clean-floor{display:none}.room{background-image:url('assets/landscape-room-v11.webp')}.machine-position{top:350px}.sign-position{top:450px}
 /* Freestanding mascot in the user-marked left corner. */
 .mascot-position{position:absolute;left:55px;top:450px;width:205px;height:273px;z-index:1;pointer-events:none}.mascot-position img{display:block;position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center bottom}.mascot-shadow{position:absolute;left:26px;right:20px;bottom:-1px;height:17px;background:#77502b38;border-radius:50%;filter:blur(6px)}
 
@@ -59,7 +59,7 @@
 /* Cake belongs beside the left menu, at the arrow-marked counter position. */
 .counter-cake{left:248px}
 /* Correct the banana/lemon and blend the yellow-strip color patches. */
-.room{background-image:url('assets/landscape-room-v11.png')}
+.room{background-image:url('assets/landscape-room-v11.webp')}
 /* Set the plate back from the counter lip, leaving a visible tabletop edge. */
 .counter-cake{top:514px}
 /* Countertop is in front of the cashier, while the register and cake sit above it. */

@@ -6,7 +6,7 @@ function tone(f=520){if(!sound)return;try{audio??=new(window.AudioContext||windo
 for(let i=0;i<26;i++){const row=Math.floor(i/7),col=i%7,p=PRIZES[i%PRIZES.length],b=document.createElement('div');b.className='capsule';b.style.cssText=`left:${15+col*44+(row%2)*13}px;top:${210+row*31}px;--r:${i*51}deg;--dx:${i%2?16:-16}px;--delay:-${i*.07}s;--tag-bg:${p.color};--tag-ink:${p.accent}`;b.innerHTML='<i class="capsule-content">STAYREAL</i>';$('balls').append(b);}
 function coinUI(){
 const offering=phase==='idle'&&state.coin==='none';
-$('staffImage').src=offering?'assets/coin-staff.png':'assets/coin-staff-idle.png';
+$('staffImage').src=offering?'assets/coin-staff.webp':'assets/coin-staff-idle.webp';
 $('staffImage').alt=offering?'举着银色扭蛋币的女生店员':'双手自然下垂、已递出扭蛋币的女生店员';
 $('coinBtn').disabled=phase!=='idle'||state.coin==='inserted';$('coinBtn').draggable=phase==='idle'&&state.coin==='held';
 $('coinLabel').textContent=phase==='turning'?'正在出蛋…':phase==='ready'?'点击扭蛋查看惊喜':state.coin==='none'?'领取一枚扭蛋币':state.coin==='held'?'点击扭蛋机金属旋钮上的投币口':'点击旋钮转一圈';
