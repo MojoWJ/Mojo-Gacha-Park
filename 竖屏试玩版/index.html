@@ -1,0 +1,483 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f4e9"><title>MOJO HOLIDAY · 竖屏试玩版</title><style>:root{--ink:#304d42;--green:#38795f;--paper:#f8f7ef;--muted:#8a968b}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans SC',system-ui,sans-serif}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #dd9c43;outline-offset:5px}button{border:0}header{max-width:1360px;margin:auto;height:108px;padding:0 6%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-size:19px;font-weight:800;letter-spacing:2px}.brandmark{background:#e4eadb;border-radius:50%;font-size:32px;width:48px;height:48px;display:grid;place-items:center;color:#53836c}.brand small{display:block;font-size:8px;letter-spacing:3px;margin-top:4px}nav{display:flex;gap:14px}nav button{background:transparent;border:1px solid #dde1d3;border-radius:30px;padding:11px 18px;font-size:12px}nav b{font-size:10px;padding-left:12px;color:#75917f}main{max-width:1240px;margin:auto;display:grid;grid-template-columns:44% 56%;min-height:680px;padding:12px 4% 0}.intro{padding:50px 0 20px 25px;position:relative;z-index:2}.eyebrow{font-size:11px;letter-spacing:3px;display:flex;gap:9px;align-items:center}.eyebrow span{width:7px;height:7px;background:#79a989;border-radius:50%}h1{font-size:clamp(40px,4.6vw,65px);line-height:1.4;letter-spacing:-2px;margin:20px 0 22px;font-weight:900;position:relative;width:max-content}h1 span{color:#6b9b74}h1 svg{position:absolute;width:200px;bottom:-8px;right:0;fill:none;stroke:#e3c47c;stroke-width:6;stroke-linecap:round}.intro p{font-size:13px;color:#879486;line-height:2.2}.series{display:flex;gap:15px;align-items:center;margin:30px 0}.mini-art{width:69px;height:72px;border-radius:18px;background:#ecefdf;padding:6px}.series small{font-size:9px;letter-spacing:1.5px;color:#8d9b87}.series strong{display:block;font-size:12px;margin:6px 0}.series span{font-size:10px;color:#9b9e83}.primary{background:var(--green);color:#fff;border-radius:13px;padding:17px 30px;min-width:250px;font-weight:600;box-shadow:0 7px 0 #2e624d,0 12px 25px #38795f22;transition:transform .2s}.primary:hover{transform:translateY(-2px);background:#2e6d53}.primary:active{transform:translateY(4px);box-shadow:0 3px 0 #2e624d}.primary span{font-size:21px;float:right;margin-left:40px}.primary:disabled{opacity:.55;cursor:wait}.free{font-size:10px;color:#9da38f;margin:20px 0}.steps{display:flex;align-items:center;gap:14px;font-size:10px;color:#8d998b;margin-top:40px}.steps b{color:#73957b;margin-right:6px;font-size:10px}.steps i{color:#d6dacd}.stage{position:relative;min-height:650px;display:flex;align-items:center;flex-direction:column;background:radial-gradient(ellipse at 50% 48%,#e6eddc 0,transparent 66%)}.orbit{border:1px solid #dce4d4;border-radius:50%;position:absolute;top:52px;width:520px;height:520px;max-width:100%}.o2{width:450px;height:450px;top:88px;border-style:dashed}.machine{position:relative;width:350px;height:570px;margin-top:14px;filter:drop-shadow(0 10px 10px #5a715411)}.globe{width:348px;height:348px;position:absolute;top:0;left:1px;border-radius:50%;border:3px solid #b9cfc4;background:radial-gradient(circle at 35% 22%,#fff9,#e4f3e833 50%,#bad7c25c);box-shadow:inset 0 0 0 7px #fff5,inset -14px -7px 24px #699b7420,0 5px 0 #9eb7a5;overflow:hidden;z-index:2}.globe:after{content:'';position:absolute;inset:12px;border-radius:50%;border:1px solid #fff8;pointer-events:none}.stem{height:250px;width:7px;background:linear-gradient(90deg,#afc4b588,#f7fffbbb,#93b29b66);position:absolute;left:50%;top:12px}.glass-shine{position:absolute;top:36px;left:27px;width:48px;height:120px;border-radius:50%;border-left:13px solid #ffffffe6;transform:rotate(30deg);pointer-events:none}.logo-band{position:absolute;top:133px;width:104%;left:-2%;background:#fffcf0f2;border-top:2px solid white;border-bottom:3px solid #c9d6bd;transform:rotate(-5deg);text-align:center;padding:10px 0 12px;box-shadow:0 4px 4px #2f54311a}.logo-band small{font-size:7px;letter-spacing:4px;color:#889c70}.logo-band strong{display:block;font-size:21px;letter-spacing:1px;font-weight:900}.logo-band strong span{color:#e8b970;font-size:26px}.pedestal{position:absolute;top:300px;left:35px;width:280px;height:257px;background:linear-gradient(100deg,#d7dfd3,#fffef5 23%,#f4f3e9 73%,#d1d9cc);clip-path:polygon(16% 0,84% 0,100% 98%,0 98%);border-radius:30px 30px 25px 25px}.panel{position:absolute;top:48px;left:81px;width:118px;height:100px;background:#e7eadd;border-radius:12px;box-shadow:inset 1px 2px 6px #64725a20;text-align:center;padding-top:10px}.coin{position:absolute;right:10px;top:10px;color:#a7b6a2;font-size:12px}#knob{width:57px;height:57px;border-radius:50%;background:linear-gradient(135deg,#fff,#9caeaa 35%,#f8fcf6 53%,#93a29c);border:4px solid #bec9bf;box-shadow:0 4px 0 #8a9d92,0 6px 9px #53654f30;position:relative;touch-action:none}.handle{position:absolute;left:1px;top:17px;width:47px;height:15px;border-radius:8px;background:linear-gradient(#fff,#bdc8c0);border:1px solid #97a99b;box-shadow:0 3px 2px #63726155}.turn-label{font-size:5px;letter-spacing:1px;margin-top:12px;color:#8e9d87}.service{position:absolute;top:156px;width:100%;text-align:center;color:#b7bda4;font-size:17px}.service small{font-size:5px;letter-spacing:2px}.hatch{position:absolute;top:193px;left:104px;width:72px;height:52px;background:linear-gradient(#536356,#899883);border:6px solid #d2d9c9;border-bottom:5px solid #bec9b7;border-radius:35px 35px 12px 12px;box-shadow:inset 0 5px 7px #293e3a66;overflow:hidden;padding:0}.hatch:disabled{cursor:default}.foot{position:absolute;bottom:0;height:9px;background:#b4c1ad;width:100%;border-radius:50%}.shadow{position:absolute;width:350px;height:36px;border-radius:50%;background:#49684320;filter:blur(8px);bottom:1px}.capsule,.drop-ball{border-radius:50%;background:linear-gradient(160deg,#ffffffdd 0 49%,var(--c) 50%);border:1px solid #abc3ac99;box-shadow:inset 4px 4px 5px #fff9,inset -4px -4px 7px #58795b20,1px 3px 3px #51664e22}.capsule{position:absolute;width:57px;height:57px;transform:rotate(var(--r))}.capsule:after,.drop-ball:after{content:'';position:absolute;width:15px;height:7px;border-radius:50%;background:#fffc;top:8px;left:9px;transform:rotate(-30deg)}.mixing .capsule{animation:tumble .48s ease-in-out infinite alternate;animation-delay:var(--delay)}@keyframes tumble{to{translate:var(--dx) -32px;rotate:70deg}}.drop-ball{display:none;position:absolute;width:37px;height:37px;left:11px;top:4px;--c:#e5b1b7}.hatch.ready .drop-ball{display:block;animation:drop .7s ease-out}.hatch.ready{cursor:pointer;box-shadow:0 0 0 5px #e8c46a88}@keyframes drop{0%{transform:translateY(-80px) rotate(0)}65%{transform:translateY(3px) rotate(130deg)}80%{transform:translateY(-12px) rotate(150deg)}100%{transform:translateY(0) rotate(180deg)}}.spark{position:absolute;color:#d4bb72}.s1{left:8%;top:180px;font-size:33px}.s2{right:7%;top:380px;color:#8aaa83;font-size:27px}.s3{right:15%;top:28px;font-size:31px}.float-label{position:absolute;right:-5px;top:130px;z-index:3;background:#fffdf5;padding:12px 17px;border:1px solid #e4e5d4;border-radius:30px;font-size:10px;transform:rotate(9deg);box-shadow:0 5px 10px #5e74440a}.float-label span{color:#c49e7e;margin-left:8px}.status{font-size:11px;color:#83927c;background:#edf0e3;padding:10px 20px;border-radius:30px;margin-top:16px}footer{max-width:1240px;padding:24px 6%;margin:auto;border-top:1px solid #e5e7db;display:flex;justify-content:space-between;color:#a1aa97;font-size:10px;letter-spacing:1px}dialog{border:1px solid #e0e6d4;border-radius:25px;padding:35px;background:#fbfaf2;color:var(--ink);box-shadow:0 25px 100px #253f3855;max-height:90dvh;overflow:auto}dialog::backdrop{background:#233f3666;backdrop-filter:blur(8px)}.close{background:#edf0e5;width:32px;height:32px;border-radius:50%;font-size:23px;position:absolute;top:15px;right:15px}#reveal{width:410px;text-align:center}#revealContent>small{letter-spacing:3px;color:#8d9d7f;font-size:9px}#revealContent h2{margin:15px 0 8px}#revealContent p{font-size:12px;color:#85927c;line-height:1.9}.prize-art{width:190px;height:190px;margin:15px auto;background:radial-gradient(#e6edd7,transparent 68%);animation:appear .5s ease-out}.prize-art svg{width:100%;height:100%}@keyframes appear{from{transform:scale(.5) rotate(-15deg);opacity:0}}.badge{display:inline-block;padding:5px 14px;background:#e8ecd8;border-radius:20px;font-size:10px;color:#7b946b}.open-egg{width:130px;height:130px;border-radius:50%;margin:40px auto;background:linear-gradient(#fff 49%,#ecc5bc 50%);border:3px solid #d8bdab;box-shadow:inset 12px 12px 10px #fff9,0 10px 0 #e3dccb;position:relative;animation:wobble 1s infinite alternate;font-size:22px}.open-egg:after{content:'✦';color:#fff}@keyframes wobble{to{transform:rotate(12deg)}}#gallery{width:760px;padding:35px}.gallery-head small{font-size:9px;letter-spacing:2px;color:#8b9e7f}.gallery-head h2{font-size:23px;margin:10px 0}.gallery-head h2 span{font-size:13px;color:#8a9c7b}.gallery-sub,.gallery-foot{font-size:11px;color:#8a9783}.progress{height:5px;background:#e7eada;border-radius:8px;margin:20px 0}.progress i{display:block;height:100%;background:#7fa27a;border-radius:8px;transition:width .4s}#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{background:#f0f1e6;border:1px solid #e2e6d6;border-radius:16px;text-align:center;padding:14px 8px;position:relative}.card svg{width:100%;max-width:110px}.card h3{font-size:12px;margin:5px}.card small{font-size:9px;color:#98a18c}.card.locked svg{filter:grayscale(1);opacity:.2}.card .qty{position:absolute;top:9px;right:10px;font-size:9px;color:#899e78}.gallery-foot{text-align:center;margin:24px 0 0}@media(min-width:1400px){main{padding-top:30px;padding-bottom:30px}.machine{transform:scale(1.06);transform-origin:top center}.status{margin-top:45px}}@media(max-width:800px){header{height:85px;padding:0 6%}.brand{font-size:15px}.brandmark{width:38px;height:38px;font-size:26px}nav button{padding:9px 12px}nav b{padding-left:5px}main{grid-template-columns:1fr;padding:0 5%}.intro{text-align:center;padding:18px 0 0}.eyebrow{justify-content:center}h1{font-size:39px;line-height:1.3;margin:15px auto}h1 br{display:none}h1 svg{width:130px}.intro p{font-size:11px;margin:20px 0}.series{justify-content:center;margin:18px 0}.mini-art{width:51px;height:55px}.steps{display:none}.stage{grid-row:2;min-height:600px;margin-top:15px}.machine{transform:scale(.95);transform-origin:top center;margin-bottom:-30px}.float-label{right:0;font-size:9px}.primary{padding:13px 24px}.free{margin:15px 0 0}.orbit{width:420px;height:420px}.status{font-size:10px}.s1{left:0}.s2{right:0}footer{padding:20px 5%;font-size:8px;letter-spacing:0}#grid{grid-template-columns:repeat(2,1fr)}dialog{max-width:94vw}#gallery{padding:25px 18px}.gallery-head h2{font-size:20px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+/* Reference machine: clear acrylic, patterned lettering, white body and chrome hardware. */
+:root{--ink:#3b4144;--green:#626b70;--paper:#f4f4f2}body{background:var(--paper)}header{height:80px;max-width:1100px}.brand{font-size:16px;letter-spacing:1px}nav button{border-color:#d4d7d7}nav b{color:#777}main{display:block;max-width:950px;min-height:0;padding:0 20px}.stage{background:none;min-height:0;padding-bottom:24px}.machine{height:713px;width:360px;margin-top:10px;filter:drop-shadow(0 10px 8px #33333310)}.globe{width:358px;height:358px;left:1px;border:2px solid #b8bfc3;background:radial-gradient(ellipse at 35% 22%,#ffffff66,transparent 47%),linear-gradient(110deg,#d6e0e525,#fff2 40%,#9dabb121);box-shadow:inset 0 0 0 5px #fff5,inset -8px -5px 15px #6c7a8220,0 4px 0 #abb3b6;overflow:hidden}.globe:after{inset:7px;border-color:#ffffff70}.stem{left:49.5%;top:5px;height:294px;width:4px;background:linear-gradient(90deg,#88929599,#f4f6f7,#7e888a88)}.top-rim{position:absolute;left:126px;top:0;width:107px;height:26px;border-radius:50%;border:7px solid #a7afb5;background:#e6e8ed80;box-shadow:0 2px 0 #fffc}.mixer{position:absolute;top:259px;left:100px;width:155px;height:19px;background:linear-gradient(#fff,#c2c7c9);border-radius:50%;border:1px solid #adb3b4}.glass-shine{top:33px;left:22px;width:55px;height:151px;border-left:8px solid #ffffffad}.reference-logo{position:absolute;top:109px;left:26px;width:335px;height:97px;transform:rotate(-3deg);object-fit:fill;z-index:4}.equator{position:absolute;top:197px;left:-5px;width:367px;height:12px;border-radius:50%;border:4px solid #edf0ec;box-shadow:0 2px 2px #67767b44;transform:rotate(-3deg);z-index:5}.pedestal{top:331px;left:28px;width:304px;height:365px;clip-path:polygon(19% 0,81% 0,100% 97%,95% 100%,5% 100%,0 97%);border-radius:10px 10px 30px 30px;background:linear-gradient(98deg,#c7cbca 0,#f0f1ef 14%,#fff 27%,#f9faf8 74%,#d4d8d6 95%,#bfc5c3);box-shadow:inset 0 -8px 0 #b3b9b8}.panel{top:44px;left:95px;width:114px;height:122px;border-radius:1px;background:linear-gradient(145deg,#d9dddc,#f4f5f3 35%);box-shadow:inset 0 5px 8px #65716c1f;border:1px solid #d1d5d4;display:grid;place-items:center;padding:0}.panel:before{content:'';position:absolute;inset:25px 19px 17px;border:1px solid #b6bfbd;border-radius:7px;background:radial-gradient(circle at 6px 6px,#8a9392 1px,transparent 2px),radial-gradient(circle at 66px 6px,#8a9392 1px,transparent 2px),#ecefed}.panel:after{content:'';position:absolute;top:12px;width:47px;height:3px;background:#9da6a4;box-shadow:0 1px white}#knob{width:53px;height:53px;margin-top:18px;border-radius:33%;clip-path:polygon(28% 0,72% 0,100% 28%,100% 72%,72% 100%,28% 100%,0 72%,0 28%);border:5px ridge #c3cccc;background:conic-gradient(#edf2f3,#677577,#fcffff,#9ba7a7,#f5fafa,#798787,#edf2f3);box-shadow:0 4px 1px #6d7878}.handle{left:0;top:16px;width:46px;height:16px;background:linear-gradient(#faffff,#99a6a8 45%,#eff4f4 55%,#6d797b);border-radius:4px;transform:rotate(20deg);border-color:#758184}.service{top:183px;left:89px;width:126px;height:74px;border:1px solid #acb5b4;background:linear-gradient(110deg,#e6e9e7,#f7f8f6);transform:rotate(-3deg)}.service span{position:absolute;left:8px;bottom:12px;width:9px;height:11px;border-radius:50%;border:2px solid #949e9d;background:#d8dfdc}.hatch{top:278px;left:119px;width:66px;height:64px;border:5px solid #e4e8e5;border-bottom:9px solid #bcc5c2;border-radius:36px 36px 11px 11px;background:linear-gradient(130deg,#424d52,#8b9699);box-shadow:inset 0 7px 7px #1d292b60,0 0 0 1px #b9c1bd}.hatch.ready{box-shadow:inset 0 7px 7px #1d292b60,0 0 0 2px #8c9ca0}.foot{bottom:0;height:11px;background:linear-gradient(#d2d8d5,#9da8a4,#e3e7e4);border-radius:45%}.shadow{bottom:6px;background:#29373c22;width:360px}.capsule,.drop-ball{background:linear-gradient(180deg,#ffffff08 0 47%,#dae1e34d 48%,#fff 50%,#fafbf9 75%,#d5dcd9 100%);border:1px solid #aeb9bd99;box-shadow:inset 3px 3px 5px #ffffffa0,inset -3px -3px 6px #6e7b7c33,1px 3px 3px #58606520;isolation:isolate}.capsule{overflow:hidden}.capsule-content{display:block;position:absolute;width:22px;height:26px;left:16px;top:13px;z-index:-1;border-radius:45% 45% 35% 35%;background:linear-gradient(135deg,#d7b576,#b18c48);box-shadow:inset 3px 3px 4px #ffffff45;opacity:.8}.capsule:nth-child(3n) .capsule-content{background:linear-gradient(135deg,#d5a8a1,#b8746e)}.capsule:nth-child(4n) .capsule-content{background:linear-gradient(135deg,#c7b6d0,#8e7d98)}.capsule:nth-child(5n) .capsule-content{background:linear-gradient(135deg,#a9c6ba,#719184)}.capsule:before,.drop-ball:before{content:'';position:absolute;inset:49% 0 0;border-radius:0 0 50% 50%;background:linear-gradient(#fff,#f3f5f2 65%,#d1d9d7);z-index:1}.capsule:after,.drop-ball:after{z-index:2;width:17px;height:6px;background:#fffd;top:9px;left:7px}.drop-ball{top:10px;left:10px}.drop-ball .capsule-content{width:15px;height:18px;left:10px;top:8px}.status{margin-top:0;background:none;color:#7b8588;font-size:11px}.stage>.primary{margin-top:5px;min-width:190px;border-radius:7px;padding:12px 24px;box-shadow:0 3px 0 #465056;background:#626e74}.open-egg{background:linear-gradient(#ffffff1a 0 48%,#d5dce188 49%,#fff 51%,#e7ece9 100%);border:2px solid #b9c4c7;box-shadow:inset 8px 5px 10px #ffffffb0,0 7px 0 #d9deda;isolation:isolate;overflow:hidden}.open-egg .capsule-content{width:51px;height:54px;left:37px;top:29px}.open-egg:before{content:'';position:absolute;inset:50% 0 0;border-radius:0 0 50% 50%;background:linear-gradient(#fff,#dfe5e2);z-index:1}.open-egg:after{content:none}footer{max-width:950px;border-color:#ddd;font-size:9px}.gallery-head small{color:#8c9395}@media(min-width:1400px){main{padding-top:0;padding-bottom:0}.machine{transform:none}.status{margin-top:0}}@media(max-width:800px){header{height:70px}.stage{margin-top:0;min-height:0}.machine{transform:none;margin:0;height:713px}.status{margin-top:0}.stage>.primary{margin-top:0}main{padding:0 8px}}@media(max-width:380px){.machine{transform:scale(.88);transform-origin:top center;margin-bottom:-85px}.stage{overflow:hidden}.status{font-size:10px}}
+/* Fixed exhibition composition; scales as one scene to preserve alignment. */
+:root{--ink:#253c53;--paper:#f7f6f2}body{background:#f7f6f2}header{max-width:1280px;padding:0 4%;height:76px}.brand{font-size:16px;letter-spacing:1.6px}.brand small{display:inline;font-weight:400;font-size:10px;letter-spacing:2px;margin-left:12px;color:#83909b}nav button{background:#fff8}.room-page{max-width:1280px;padding:0 22px;display:block;margin:auto}.room-viewport{width:100%;position:relative;overflow:hidden;border-radius:4px;box-shadow:0 14px 45px #334b5e17;background:#e3edf1}.room{width:1180px;height:850px;position:relative;transform-origin:top left;isolation:isolate;overflow:hidden}.back-wall{position:absolute;inset:0 0 170px;background:radial-gradient(ellipse at 50% 24%,#f3f8fa99,transparent 65%),linear-gradient(#dcebf3,#c4dfed);box-shadow:inset 0 -3px #8da9b55c}.back-wall:after{content:'';position:absolute;left:110px;right:110px;bottom:0;height:11px;background:linear-gradient(#d7e4e7,#f9fbf7);box-shadow:0 3px 5px #4e6b7c33}.left-wall{position:absolute;inset:0;background:linear-gradient(90deg,#8faebf,#c5dae4);clip-path:polygon(0 0,110px 60px,110px 680px,0 850px)}.right-wall{position:absolute;inset:0;background:linear-gradient(90deg,#e3edf0,#a7c1cf);clip-path:polygon(1070px 60px,1180px 0,1180px 850px,1070px 680px)}.room-floor{position:absolute;left:0;right:0;bottom:0;height:170px;background:linear-gradient(#d1d4cf,#edece6);clip-path:polygon(110px 0,1070px 0,1180px 100%,0 100%);box-shadow:inset 0 8px 15px #4b647b22}.room-floor:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 60px,#87979926 61px 62px),repeating-linear-gradient(90deg,transparent 0 230px,#87979926 231px 232px);transform:perspective(160px) rotateX(28deg);transform-origin:top}.ceiling-edge{position:absolute;left:110px;right:110px;top:58px;height:2px;background:#ffffff88;box-shadow:0 0 35px 10px #fff7}.wall-decal{position:absolute;left:var(--left);top:var(--top);width:var(--width);overflow:hidden;transform:rotate(var(--angle));border:2px solid #eac864;border-radius:9px;background:#ee87a5;box-shadow:0 3px 4px #33566d1c}.wall-decal img{position:absolute;height:auto;max-width:none;display:block}.wall-title{position:absolute;left:330px;top:196px;width:520px;text-align:center;color:#2a648b}.wall-title span{font-size:29px;font-weight:900;letter-spacing:6px}.wall-title small{display:block;font-size:8px;letter-spacing:5px;margin-top:9px;color:#668ca2}.machine-position{position:absolute;left:220px;top:83px;width:360px;height:713px;z-index:3}.machine{margin:0;transform:none!important;height:713px!important}.machine .shadow{filter:blur(9px);height:30px;bottom:2px;background:#263b4550}.machine .globe{background:radial-gradient(ellipse at 30% 16%,#fff9,transparent 48%),linear-gradient(110deg,#bdcfdc16,#fff1 40%,#778f9e19);border-color:#c1d0d3;box-shadow:inset 0 0 0 5px #fff5,inset -8px -5px 15px #4f6a7b15,0 4px 0 #aebabc}.sign-position{position:absolute;left:650px;top:268px;width:300px;height:498px;z-index:2}.sign-board{display:block;position:absolute;top:0;left:0;width:300px;padding:0;border:6px ridge #eef2f0;background:white;border-radius:0;box-shadow:5px 8px 13px #29445724;z-index:2;transition:box-shadow .2s}.sign-board:hover{box-shadow:5px 8px 18px #29445748}.sign-board img{width:100%;height:auto;display:block}.sign-pole{position:absolute;top:370px;left:143px;width:15px;height:118px;background:linear-gradient(90deg,#aebbbd,#fafcf9 40%,#c2cbcb);box-shadow:3px 2px 3px #304c6022}.sign-base{position:absolute;left:49px;bottom:0;width:204px;height:28px;background:linear-gradient(#fcfdfa 60%,#c1cbcb 62%);transform:skewX(-12deg);box-shadow:7px 12px 12px #304c602d}.room-controls{display:flex;align-items:center;justify-content:center;gap:20px;padding:20px 0 18px;flex-wrap:wrap}.room-controls .status{margin:0;padding:0;background:none;font-size:11px}.room-controls .primary{min-width:155px;padding:11px 20px;font-size:12px;box-shadow:0 3px 0 #465c71;border-radius:6px;background:#436e8c}.room-controls .primary span{font-size:17px;margin-left:25px}.room-controls>small{width:100%;text-align:center;color:#8d979d;font-size:9px;letter-spacing:.5px}footer{max-width:1240px;padding:16px 3%;font-size:9px;border-color:#e1e3df}#posterDialog{padding:0;border-radius:3px;width:min(680px,94vw);background:white;max-height:94dvh}#posterDialog>img{width:100%;display:block}#posterDialog .close{position:fixed;top:20px;right:20px;z-index:20;background:#fff;box-shadow:0 2px 8px #0003}#posterDialog::backdrop{background:#132b42bb}@media(max-width:800px){header{height:65px;padding:0 4%}.brand{font-size:12px}.brand small{display:none}nav{gap:7px}nav button{font-size:10px;padding:8px 10px}.room-page{padding:0 10px}.room-controls{gap:14px;padding-top:20px}.room-controls .status{width:100%;text-align:center;font-size:10px}.machine{margin:0!important}.room-viewport{border-radius:2px}}@media print{@page{size:A4 landscape;margin:10mm}body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}header,footer,.room-controls,dialog{display:none!important}.room-page{max-width:none;padding:0}.room-viewport{width:277mm!important;height:199.5mm!important;border-radius:0;box-shadow:none}.room{transform:scale(.887)!important;transform-origin:top left}.room-viewport{break-inside:avoid}}
+.wall-title{top:17px}.wall-title span{font-size:23px}.wall-title small{margin-top:5px;font-size:7px}
+/* Six uploaded capsule variants. Photos remain unmodified. */
+#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:#edf1f3;border-color:#d9e2e7;padding:24px 10px 14px}.card>img{display:block;width:100%;height:145px!important;object-fit:contain;border-radius:6px;margin:0 auto 12px}.card.locked>img{opacity:.5;filter:grayscale(.5)}.card h3{font-size:12px}.card small{font-size:9px;color:#6a7f8c}.prize-art{width:235px;height:255px;background:none}.prize-art img{border-radius:8px}.capsule-content,.capsule:nth-child(3n) .capsule-content,.capsule:nth-child(4n) .capsule-content,.capsule:nth-child(5n) .capsule-content{background:linear-gradient(180deg,var(--tag-bg,#e4c360) 0 62%,#f3eddf 63%);color:var(--tag-ink,#343635);border-radius:3px;font:900 5px/18px Arial,sans-serif;letter-spacing:-.6px;overflow:hidden;box-shadow:inset 2px 0 3px #fff6,inset -2px 0 3px #0002;opacity:1}.drop-ball .capsule-content{font-size:3px;line-height:12px}.open-egg .capsule-content{font-size:9px;line-height:33px;letter-spacing:-1px}.badge{background:#e5edf1;color:#547085}@media(max-width:540px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card>img{height:125px!important}}
+
+/* Landscape A/B artwork must remain large enough to read. */
+#reveal{width:740px;max-width:94vw;padding:35px 26px}.prize-art{width:100%;height:auto;aspect-ratio:3;margin:28px auto 18px;background:white;border-radius:6px;overflow:hidden}.prize-art img{display:block;width:100%;height:100%;object-fit:contain}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card>img{height:auto!important;aspect-ratio:3;object-fit:contain;background:white}.card{padding-top:28px}#gallery{width:900px}@media(max-width:540px){#reveal{padding:35px 12px 20px}#grid{grid-template-columns:1fr}.card>img{height:auto!important;aspect-ratio:3}.prize-art{margin-top:20px}}
+.coin-tray{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #c9d1d6;border-radius:10px;padding:9px 16px;font-size:11px;color:#526778;min-height:72px}.coin-tray img{width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 2px 2px #233b4c33)}.coin-tray.held{border-color:#688ca6;background:#f0f6fa;cursor:grab}.coin-tray:disabled{opacity:.5;cursor:default}.coin-slot{position:absolute;left:34px;top:4px;width:46px;height:24px;z-index:3;background:transparent;overflow:visible;padding:0;border-radius:4px}.coin-slot span{position:absolute;left:4px;right:4px;top:12px;height:4px;background:#404a4e;border:1px solid #99a6a9;box-shadow:0 1px 0 white;border-radius:2px}.coin-slot img{display:none;position:absolute;left:9px;top:-16px;width:28px;height:28px;object-fit:contain;z-index:1}.coin-slot.accepting{outline:2px solid #6b9cbe;outline-offset:3px;background:#cce5f459;animation:slotPulse 1s ease-in-out infinite alternate}.coin-slot.accepting img{display:block;opacity:.5}.coin-slot.loaded img{display:block;animation:insertSilver .35s ease-out;transform:translateY(7px) scaleX(.7)}.panel:after{display:none}.room-controls>.status{max-width:320px}.room-controls .primary{min-width:170px}#knob{touch-action:manipulation}@keyframes slotPulse{to{outline-color:#a8c3d6}}@keyframes insertSilver{from{transform:translateY(-12px) scaleX(1);opacity:.5}to{transform:translateY(7px) scaleX(.7);opacity:1}}@media(max-width:800px){.coin-tray{min-height:66px;padding:7px 14px}.coin-tray img{width:48px;height:48px}.room-controls>.status{max-width:none;order:2}.room-controls>small{order:3}.coin-slot{width:62px;left:26px;height:28px}.coin-slot span{left:12px;right:12px}.coin-slot img{left:17px}}@media(prefers-reduced-motion:reduce){.coin-slot.accepting{animation:none}}
+/* Nine original posters, each mounted separately in a spaced frame. */
+.room{height:1110px}.back-wall{bottom:170px}.left-wall{clip-path:polygon(0 0,110px 60px,110px 940px,0 1110px)}.right-wall{clip-path:polygon(1070px 60px,1180px 0,1180px 1110px,1070px 940px)}.framed-gallery{position:absolute;left:120px;top:100px;width:940px;display:flex;flex-wrap:wrap;justify-content:center;gap:26px 28px;z-index:1}.poster-frame{width:150px;height:201px;margin:0;padding:6px;background:linear-gradient(130deg,#fafaf5,#aeb9ba 48%,#edf2ef);border:1px solid #acb7b8;box-shadow:3px 5px 7px #35516a30,inset 0 0 0 1px #fff;flex-shrink:0}.poster-crop{height:100%;width:100%;position:relative;overflow:hidden;background:#fff}.poster-crop img{position:absolute;max-width:none;height:auto;display:block}.wall-title{top:15px;left:290px;width:600px;height:65px}.wall-title img{width:100%;height:100%;object-fit:contain;display:block}.machine-position{top:545px;left:263px;transform:scale(.7);transform-origin:top left}.sign-position{top:635px;left:680px;transform:scale(.82);transform-origin:top left}@media print{.room{transform:scale(.679)!important}}
+.wall-title{top:0;height:96px;overflow:hidden}.wall-title img{width:600px;height:200px;max-width:none;object-fit:fill;transform:translateY(-50px)}
+/* Five remaining framed posters with clear ceiling/title/machine spacing. */
+.wall-title{top:145px;left:210px;width:760px;height:110px;overflow:hidden}.wall-title img{position:absolute;left:0;top:50%;width:100%;height:auto;object-fit:contain;transform:translateY(-50%)}.framed-gallery{top:300px;left:127px;width:926px;flex-wrap:nowrap;gap:44px}.poster-frame{width:150px;height:201px}
+/* Reference exhibition shopfront and white illustrated floor. */
+.room{background:#f5efda url('assets/landscape-room-v11.webp') center center/100% 100% no-repeat}.back-wall,.left-wall,.right-wall,.room-floor,.ceiling-edge,.framed-gallery{display:none}.wall-title{top:214px;left:320px;width:540px;height:86px}.machine-position{top:350px;left:205px;transform:scale(.98);transform-origin:top left}.sign-position{top:453px;left:690px;transform:scale(1.18);transform-origin:top left}
+.wall-title{top:294px;left:390px;width:400px;height:78px}.machine-position{top:390px}.sign-position{top:500px}
+/* Move both objects toward the shop wall on the same floor depth. */
+.machine-position{top:315px;left:220px;transform:scale(.91)}.sign-position{top:425px;left:690px;transform:scale(1.08)}.wall-title{top:286px;left:390px;width:400px;height:90px}
+.wall-title{left:397px;width:386px}
+/* Match the marked footprint; keep the foreground floor lettering unobstructed. */
+.machine-position{top:130px;left:270px}.sign-position{top:240px;left:650px}
+/* Smaller objects: fruit sits behind the globe's clear upper section. */
+.machine-position{top:200px;left:325px;transform:scale(.78)}.sign-position{top:330px;left:680px;transform:scale(.86)}.machine .globe{background:radial-gradient(ellipse at 28% 14%,#ffffff26,transparent 48%),linear-gradient(110deg,#cbd9de08,#fff0 40%,#8197a00a);box-shadow:inset 0 0 0 4px #ffffff36,inset -5px -3px 12px #4f6a7b0d,0 3px 0 #aebabc}.machine .glass-shine{border-left-color:#ffffff66}
+/* Align the machine logo and bases to the user's red reference marks. */
+.machine-position{top:365px;left:300px;transform:scale(.74)}.sign-position{top:465px;left:680px;transform:scale(.86)}
+/* Replace the old shifted photo strip with a single, uniform floor layer. */
+.clean-floor{position:absolute;left:0;right:0;top:638px;bottom:0;z-index:0;background:#fff1dc;clip-path:polygon(11% 0,89% 0,100% 18%,100% 100%,0 100%,0 18%);pointer-events:none;overflow:hidden}.floor-lettering{position:absolute;left:50%;top:258px;width:540px;height:190px;object-fit:contain;transform:translateX(-50%) perspective(650px) rotateX(30deg);transform-origin:center}.floor-dot{position:absolute;width:34px;height:12px;border-radius:50%;background:var(--dot)}.floor-gift{position:absolute;width:75px;height:52px;background:#f0c539;transform:rotate(-15deg) skewX(12deg)}.floor-gift:before{content:'';position:absolute;left:29px;top:0;width:15px;height:100%;background:#e55442}.floor-gift:after{content:'';position:absolute;left:0;top:18px;width:100%;height:12px;background:#e55442}.gift-left{left:1%;bottom:15px}.gift-right{right:1%;bottom:42px;background:#3494bf;transform:rotate(20deg) skewX(-10deg)}.gift-right:before,.gift-right:after{background:#efc735}
+
+.room::after{content:none;display:none}
+/* Match the floor to the room's warm cream walls. */
+.clean-floor{background:#f5dfb5}
+/* Restore the broad floor wordmark and sparse reference-style decorations. */
+.floor-lettering{top:248px;width:790px;height:220px;object-fit:fill;transform:translateX(-50%) perspective(900px) rotateX(22deg)}.floor-dot{box-shadow:none}.floor-gift{width:130px;height:88px;border-radius:9px;background:#d84734;transform:rotate(-24deg) skewX(10deg)}.floor-gift:before{left:50px;width:24px;background:#edb733}.floor-gift:after{top:31px;height:21px;background:#edb733}.gift-left{left:-47px;bottom:-17px}.gift-right{left:61%;right:auto;bottom:-58px;background:#d84734;transform:rotate(18deg) skewX(-8deg)}.gift-right:before,.gift-right:after{background:#edb733}
+/* Restore the complete reflective reference floor; move only its lettering. */
+.clean-floor{display:none}.room{background-image:url('assets/landscape-room-v11.webp')}.machine-position{top:350px}.sign-position{top:450px}
+/* Freestanding mascot in the user-marked left corner. */
+.mascot-position{position:absolute;left:55px;top:450px;width:205px;height:273px;z-index:1;pointer-events:none}.mascot-position img{display:block;position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center bottom}.mascot-shadow{position:absolute;left:26px;right:20px;bottom:-1px;height:17px;background:#77502b38;border-radius:50%;filter:blur(6px)}
+
+/* Softer contact shadow for the illustrated exhibition mascot. */
+.mascot-shadow{background:#77502b29;filter:blur(7px)}
+/* Move the mascot closer to the back counter. */
+.mascot-position{left:105px;top:425px;width:185px;height:247px}
+/* Menu on the left backdrop, with the illustrated cake/pies at counter height. */
+.counter-menu-display{position:absolute;left:218px;top:398px;width:138px;height:190px;z-index:1;pointer-events:none}.counter-menu-display img{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block}
+/* Right-hand checkout, leaving the space behind/left free for the rabbit cashier. */
+.counter-register{position:absolute;left:612px;top:526px;width:66px;height:65px;z-index:1;pointer-events:none}.counter-register img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+/* The cashier stands behind the register; register masks only the lower/right torso. */
+.rabbit-cashier{position:absolute;left:535px;top:430px;width:122px;height:160px;z-index:1;pointer-events:none}.rabbit-cashier img{display:block;width:100%;height:100%;object-fit:fill}.counter-register{z-index:2}
+/* Smaller wall-mounted menu below the awning, plus one low countertop cake. */
+.counter-menu-display{left:225px;top:447px;width:87px;height:136px;z-index:1}.counter-menu-display img{object-fit:fill;filter:none}.counter-cake{position:absolute;left:544px;top:526px;width:82px;height:72px;z-index:2;pointer-events:none}.counter-cake img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+
+/* Reinforce the resin prop contact without changing its placement. */
+.mascot-shadow{height:15px;background:#77502b38;filter:blur(5px)}
+/* Coin intake belongs to the upper recess of the rotating chrome mechanism. */
+.knob-assembly{position:relative;width:53px;height:53px;margin-top:18px;isolation:isolate}#knob{position:absolute;inset:0;margin:0;width:53px;height:53px}.knob-assembly .coin-slot{left:8px;top:3px;width:37px;height:14px;z-index:3;border-radius:2px;touch-action:manipulation}.knob-assembly .coin-slot span{left:3px;right:3px;top:5px;height:5px;background:linear-gradient(#182023,#4d585b);border:1px ridge #becacd;box-shadow:0 -1px 0 #f5ffff,0 1px 0 #79888b;border-radius:1px}.knob-assembly .coin-slot img{left:9px;top:-13px;width:19px;height:19px}.knob-assembly .coin-slot.accepting{outline-width:1px;outline-offset:2px;background:#d5e8f333}.knob-assembly .coin-slot.loaded{outline:1px solid #a2b7a7}.knob-assembly .coin-slot.loaded img{opacity:0;animation:depositInKnob .4s ease-in forwards}@keyframes depositInKnob{from{transform:translateY(-7px) scaleX(.8);opacity:1}60%{opacity:1}to{transform:translateY(14px) scaleX(.35);opacity:0}}
+/* In-scene assistant replaces the separate lower control bar. */
+.staff-station{position:absolute;left:951px;top:558px;width:213px;height:370px;z-index:4}.staff-giver{position:relative;display:block;padding:0;border:0;background:transparent;width:100%;height:100%;cursor:pointer;touch-action:manipulation}.staff-giver>img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;transition:filter .15s}.staff-giver:hover:not(:disabled)>img{filter:brightness(1.04)}.staff-giver:disabled{cursor:default;opacity:1}.staff-coin-label{position:absolute;left:-28px;top:-9px;white-space:nowrap;background:#fffaf0;color:#4c6572;border:2px solid #d2c6ac;border-radius:25px;padding:10px 15px;font-size:19px;font-weight:600;box-shadow:0 3px 8px #5e43211a}.staff-coin-label:after{content:'';position:absolute;right:30px;bottom:-8px;width:13px;height:13px;background:#fffaf0;border-bottom:2px solid #d2c6ac;border-right:2px solid #d2c6ac;transform:rotate(45deg)}.staff-giver.held .staff-coin-label{background:#edf5e9;border-color:#9eaf97}.staff-giver.held .staff-coin-label:after{background:#edf5e9;border-color:#9eaf97}.staff-giver.held{cursor:grab}.staff-ground-shadow{position:absolute;left:45px;right:20px;bottom:0;height:17px;border-radius:50%;background:#74532c29;filter:blur(6px)}
+/* Cake belongs beside the left menu, at the arrow-marked counter position. */
+.counter-cake{left:248px}
+/* Correct the banana/lemon and blend the yellow-strip color patches. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+/* Set the plate back from the counter lip, leaving a visible tabletop edge. */
+.counter-cake{top:514px}
+/* Countertop is in front of the cashier, while the register and cake sit above it. */
+.rabbit-cashier{overflow:hidden;clip-path:inset(0 0 30px 0)}.counter-top-surface{position:absolute;left:162px;top:560px;width:860px;height:31px;z-index:1;pointer-events:none;background:linear-gradient(to bottom,#ffe573 0,#ffd44a 72%,#efb629 74%,#e6a722 100%);border-top:1px solid #ffeaa2;border-bottom:2px solid #c98d1f;clip-path:polygon(1% 0,99% 0,100% 100%,0 100%)}.counter-menu-display{z-index:0}.counter-register,.counter-cake{z-index:2}
+/* Bubu is a foreground statue: it occludes the back-counter cake plate. */
+.mascot-position{z-index:3}
+/* Keep step-by-step guidance in the speech bubble above the assistant. */
+.staff-coin-label{top:auto;bottom:calc(100% + 18px);left:-16px;width:230px;white-space:normal;text-align:center;font-size:18px;line-height:1.5;padding:10px 14px}
+
+/* Only the head-level bubble displays gameplay instructions. */
+.staff-status{display:none!important}
+/* Preserve the source rabbit's aspect ratio rather than stretching its height. */
+.rabbit-cashier{left:516px;top:443.2px;width:160px;height:auto;aspect-ratio:1309/1201}.rabbit-cashier img{width:100%;height:auto;object-fit:contain}
+
+/* A 3×3 framed gallery projected onto the left side wall. */
+
+
+
+/* Pegboard mounted flush to the right wall, behind the foreground assistant. */
+
+/* 16:9 landscape concept. The original game remains unchanged. */
+html,body{height:100%;overflow:hidden}body{height:100dvh;display:flex;flex-direction:column;background:#f5efe3}header{height:62px;min-height:62px;width:100%;max-width:none;padding:0 max(25px,env(safe-area-inset-left));background:#fbf8f0;border-bottom:1px solid #e5dacc}.brand{font-size:17px;letter-spacing:2px}.brand small{font-size:10px;letter-spacing:1.5px;color:#ab8b65}nav button{background:#fffdf7;border-color:#dfd4bf}.room-page{flex:1;width:100%;max-width:none;min-height:0;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}.room-viewport{border-radius:0;box-shadow:none;flex-shrink:0}.room{width:1600px;height:900px;background-image:url('assets/landscape-room-v11.webp');background-size:100% 100%;background-position:center}.clean-floor,.room::after,.framed-gallery,.back-wall,.left-wall,.right-wall,.room-floor,.ceiling-edge{display:none}.wall-title{left:566px;top:220px;width:468px;height:84px}.machine-position{left:510px;top:160px;transform:scale(.78)}.sign-position{left:915px;top:285px;transform:scale(.86)}.mascot-position{left:265px;top:322px;width:178px;height:238px}.counter-menu-display{left:330px;top:356px;width:77px;height:108px}.counter-cake{left:395px;top:406px;width:82px;height:72px}.rabbit-cashier{left:1164px;top:324px;width:164px;height:auto;aspect-ratio:1309/1201;clip-path:inset(0 0 25px 0)}.counter-register{left:1270px;top:409px;width:66px;height:65px}.counter-top-surface{left:185px;top:449px;width:1230px;height:25px}.staff-station{left:1305px;top:390px;width:210px;height:330px}.staff-coin-label{left:auto;right:-15px;width:260px;font-size:24px;bottom:calc(100% + 18px)}.staff-ground-shadow{left:40px;right:20px}footer{height:23px;min-height:23px;padding:3px 20px;margin:0;max-width:none;border:0;background:#fbf8f0;display:flex;justify-content:flex-end;font-size:9px;color:#9c8a70;letter-spacing:.6px}.orientation-note{display:none}.scene-touch-target{position:absolute;width:48px;height:48px;background:transparent;border:0;padding:0;z-index:10;transform:translate(-50%,-50%);touch-action:manipulation}.scene-touch-target:focus-visible{outline:2px solid #c89953;border-radius:50%}#hatchTouch{display:none}#reveal{max-height:92dvh;width:690px;padding:24px}#revealContent>small{font-size:9px}.prize-art{margin:12px auto}.gallery-head h2{margin:6px 0}.gallery-sub{margin:8px 0}#gallery{max-height:92dvh}
+@media (orientation:landscape) and (max-height:600px){header{height:42px;min-height:42px;padding:0 max(14px,env(safe-area-inset-left))}.brand{font-size:13px;letter-spacing:1px}.brand small{display:inline;font-size:8px;margin-left:8px}nav{gap:8px}nav button{padding:6px 11px;font-size:10px}footer{height:17px;min-height:17px;font-size:8px;padding:2px 15px}.staff-coin-label{font-size:36px;width:350px;right:-20px;padding:12px 18px;border-radius:30px;line-height:1.4}#reveal{padding:15px 30px;width:620px}#revealContent h2{font-size:20px;margin:5px 0}#revealContent p{font-size:10px;line-height:1.55;margin:6px 0}.prize-art{width:85%;max-height:125px;margin:5px auto}#reveal .primary{padding:9px 20px;min-width:190px}.badge{padding:3px 10px}#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card{padding:20px 8px 8px}.card h3{font-size:10px}}
+@media(orientation:portrait){.orientation-note{display:block;text-align:center;padding:14px 10px;background:#ede4d4;color:#8b714d;font-size:12px}.room-page{align-items:center}.brand{font-size:13px}.brand small{display:none}header{padding:0 14px}nav button{font-size:10px}.staff-coin-label{font-size:36px;width:350px;right:-20px}}
+/* Align layers to the generated wide counter and sign panel. */
+.wall-title{top:265px;height:68px}.counter-top-surface{top:493px;height:28px}.rabbit-cashier{top:370px}.counter-register{top:456px}.counter-menu-display{top:391px;height:120px}.counter-cake{top:445px}.sign-position{top:390px;transform:scale(.65)}
+/* Second layout pass: higher shop fascia, grounded Bubu, closer play objects. */
+.wall-title{top:170px}.machine-position{left:550px}.sign-position{left:870px}.mascot-position{left:150px;top:415px}.staff-station{left:1070px;top:535px;width:210px;height:330px}.staff-coin-label{left:-215px;right:auto;width:300px;font-size:24px}.staff-coin-label:after{right:24px}@media(orientation:landscape) and (max-height:600px){.staff-coin-label{left:-255px;right:auto;width:340px;font-size:32px}}@media(orientation:portrait){.staff-coin-label{left:-255px;right:auto;width:340px;font-size:32px}}
+.room{background-image:url('assets/landscape-room-v11.webp')}
+/* Third pass: single high fruit/sign row and refined counter furniture. */
+.wall-title{left:590px;top:86px;width:420px;height:98px}.counter-menu-display{left:390px;top:325px;width:108px;height:152px}.counter-cake{left:535px}.counter-top-surface{left:250px;width:1100px}.staff-station{left:1050px;top:490px;width:285px;height:380px}
+.room{background-image:url('assets/landscape-room-v11.webp')}.wall-title{top:100px;height:88px}
+/* Fourth pass: proportional raised menu and clearer foreground interactions. */
+.counter-menu-display{top:270px;width:108px;height:auto;aspect-ratio:1088/1445}.counter-menu-display img{width:100%;height:auto;object-fit:contain}.counter-cake{left:508px;width:64px}.machine-position{top:185px}.staff-coin-label{bottom:calc(100% + 110px)}
+
+/* Balanced spacing beside the machine; speech stays beyond its right edge. */
+.mascot-position{left:333px}
+.staff-coin-label{left:-190px;right:auto;width:300px}
+
+/* Bring Bubu forward to the marked floor line, retaining balanced horizontal spacing. */
+.mascot-position{top:480px}
+
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Enlarge Bubu uniformly by 25% around its horizontal center. */
+.mascot-position{left:310.75px;top:460px;width:222.5px;height:297.5px}
+
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Refine the apple mouth and continuous strawberry base. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* White gift with red ribbon scattered on the left foreground floor. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Raise the balloons and remove the brown strip behind them. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Symmetrical wood arch: crossbar concealed behind the awning. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Four flat illustrated fruits matched to the supplied artwork. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* Quiet footer entry and a readable, scrollable artwork disclosure. */
+footer{justify-content:space-between;align-items:center}
+.work-notes-link{padding:0 5px;background:transparent;color:#756853;font-size:10px;line-height:18px;text-decoration:underline;text-decoration-color:#b6a78c;text-underline-offset:3px;min-width:52px;min-height:18px}
+.work-notes-link:hover{color:#354c53}
+#workNotes{width:min(620px,calc(100vw - 32px));max-height:84dvh;padding:0;border:1px solid #dfd2b9;border-radius:18px;background:#fffaf1;color:#42515a;box-shadow:0 18px 70px #30251c33;overflow-y:auto;overscroll-behavior:contain;text-align:left}
+#workNotes::backdrop{background:#28323c88}
+.work-notes-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 24px 12px;background:#fffaf1;border-bottom:1px solid #e9dfce}
+.work-notes-head h2{margin:0;font-size:21px;color:#354c53}
+.work-notes-close{display:grid;place-items:center;flex-shrink:0;width:38px;height:38px;padding:0;border-radius:50%;background:#f0e9dc;color:#5b645f;font-size:26px;line-height:1}
+.work-notes-body{padding:8px 24px 24px;font-size:13px;line-height:1.9}
+.work-notes-body h3{margin:20px 0 6px;font-size:14px;color:#354c53}
+.work-notes-body p{margin:8px 0}
+.work-notes-intro{color:#7b6e58}
+@media(orientation:landscape) and (max-height:600px){.work-notes-link{font-size:9px;line-height:17px;min-height:17px}.work-notes-head{padding:10px 20px 8px}.work-notes-head h2{font-size:18px}.work-notes-body{padding:6px 20px 18px;font-size:12px}#workNotes{max-height:88dvh}}
+
+/* Keep the disclosure entry visible beside the collection button. */
+header nav .work-notes-link{padding:7px 10px;border:1px solid #dfd4bf;border-radius:18px;background:#fffdf7;color:#756853;font-size:11px;line-height:1.4;text-decoration:none;min-height:30px;white-space:nowrap}
+@media(orientation:landscape) and (max-height:600px){header nav .work-notes-link{padding:6px 8px;font-size:10px;min-height:27px}}
+
+/* Menus live inside the visible room, without a separate header or footer. */
+.room-toolbar{position:absolute;top:max(10px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:20;display:flex;align-items:center;gap:7px}
+.room-toolbar button{padding:7px 11px;border:1px solid #d9c9af;border-radius:20px;background:#fffaf1ed;color:#53616a;font-size:11px;line-height:1.4;min-height:31px;box-shadow:0 2px 7px #7d5a2220;white-space:nowrap}
+.room-toolbar .work-notes-link{font-size:11px;text-decoration:none;min-width:0}
+.room-toolbar #soundBtn{width:32px;padding:6px}
+.room-toolbar #galleryBtn b{padding-left:7px;font-size:10px}
+.save-warning[hidden]{display:none}
+.save-warning:not([hidden]){position:fixed;bottom:10px;left:50%;transform:translateX(-50%);z-index:30;margin:0;padding:7px 14px;border-radius:18px;background:#fffaf1ed;color:#756853;font-size:11px;box-shadow:0 2px 10px #7d5a2220}
+@media(orientation:landscape) and (max-height:600px){.room-toolbar{top:7px;right:max(9px,env(safe-area-inset-right));gap:5px}.room-toolbar button,.room-toolbar .work-notes-link{font-size:10px;padding:6px 9px;min-height:28px}.room-toolbar #soundBtn{width:28px}.room-toolbar #galleryBtn b{font-size:9px;padding-left:5px}}
+
+/* Match each floor letter color to the wall logo. */
+.room{background-image:url('assets/landscape-room-v11.webp')}
+
+/* One nearby instruction at a time, at native readable phone size. */
+.staff-coin-label{display:none!important}
+.nearby-guide{position:absolute;z-index:22;transform:translateY(-50%);padding:8px 12px;border:1px solid #cdbb94;border-radius:18px;background:#fffaf0f5;color:#435c66;font-size:12px;font-weight:650;line-height:1.35;white-space:nowrap;box-shadow:0 2px 8px #73572a26;touch-action:manipulation;min-height:34px}
+.nearby-guide:before{content:'';position:absolute;left:-6px;top:calc(50% - 5px);width:9px;height:9px;background:#fffaf0;border-left:1px solid #cdbb94;border-bottom:1px solid #cdbb94;transform:rotate(45deg)}
+.nearby-guide.at-coin{transform:translate(-50%,-100%)}
+.nearby-guide.at-coin:before{left:calc(50% - 5px);top:auto;bottom:-6px;transform:rotate(-45deg)}
+.nearby-guide:disabled{opacity:1;cursor:wait}
+.guide-halo{position:absolute;z-index:21;width:38px;height:38px;border:2px solid #f28a24;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);animation:guide-pulse 1.6s ease-out infinite;box-shadow:0 0 9px #ffac55}
+.guide-halo[hidden]{display:none}
+.first-play-tip{position:absolute;top:48px;left:50%;transform:translateX(-50%);z-index:23;margin:0;padding:9px 15px;border-radius:20px;background:#fffaf0ed;color:#63583e;font-size:12px;white-space:nowrap;box-shadow:0 2px 12px #73572a20;pointer-events:none}
+@keyframes guide-pulse{0%,100%{box-shadow:0 0 0 0 #f28a2480}65%{box-shadow:0 0 0 9px #f28a2400}}
+@media(prefers-reduced-motion:reduce){.guide-halo{animation:none}}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}body{display:grid;place-items:center;background:#f7e2c6}.portrait-scene{position:relative;width:min(100vw,56.25dvh);height:min(177.7778vw,100dvh);background:url('../shared-images/9dea8183de41793f.webp') center/100% 100% no-repeat;overflow:hidden;isolation:isolate;padding:0;min-height:0;max-width:none;display:block;margin:0}.offering-pose{position:absolute;inset:0;background:url('../shared-images/2d4b574cfde693a7.webp') center/100% 100%;pointer-events:none;display:none}.portrait-scene[data-step=coin] .offering-pose{display:block}.room-toolbar{top:2.5%;right:3%;gap:5px}.room-toolbar button,.room-toolbar .work-notes-link{font-size:clamp(9px,2.6vw,13px);padding:6px 9px;min-height:30px;background:#fff1e0f2}.room-toolbar #soundBtn{display:none}.room-toolbar #galleryBtn b{font-size:9px}.scene-hit{position:absolute;z-index:5;background:transparent;border:0;padding:0;min-width:44px;min-height:44px;touch-action:manipulation}.scene-hit:disabled{cursor:default}.scene-hit:focus-visible{outline:2px solid #ef8a26;border-radius:10px}#pickCoin{left:55%;top:57%;width:19%;height:12%}#turnCoin{left:29%;top:58%;width:14%;height:9%}#takeCapsule{left:30%;top:73.5%;width:14%;height:8.5%}#viewPoster{left:66%;top:32.5%;width:30%;height:17%}#takeCapsule[hidden]{display:none}.step-tip{position:absolute;z-index:7;max-width:53%;padding:7px 9px;border:1.5px solid #ed8b28;border-radius:20px;background:#fff9eef5;color:#354d59;font-size:clamp(11px,3vw,15px);font-weight:650;line-height:1.35;white-space:nowrap;box-shadow:0 2px 6px #70502a18;transform:translateY(-50%)}.step-tip:disabled{opacity:1}.step-halo{position:absolute;z-index:4;width:30px;height:30px;border:2px solid #f28a24;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;animation:pulse-orange 1.6s infinite}.step-halo[hidden]{display:none}@keyframes pulse-orange{65%{box-shadow:0 0 0 8px #f28a2400}0%,100%{box-shadow:0 0 0 0 #f28a2470}}
+#visualKnob{position:absolute;left:32%;top:59.7%;width:8.3%;height:5.1%;background:url('../shared-images/9dea8183de41793f.webp') 34.9% 62.9%/1204.82% 1960.78%;border-radius:5px;pointer-events:none;z-index:2}
+#capsuleMotion{position:absolute;left:33%;top:74.8%;width:7%;aspect-ratio:1;border:1px solid #c0c9c9;border-radius:50%;background:radial-gradient(circle at 30% 20%,#fff9,transparent 60%),linear-gradient(#ffffff30 48%,#eee 50%);box-shadow:0 2px 4px #3333;display:none;z-index:3;pointer-events:none}.portrait-scene[data-step=capsule] #capsuleMotion{display:block;animation:capsule-fall .6s ease-out}.portrait-scene[data-step=waiting] #rollingBalls{display:block}#rollingBalls{display:none;position:absolute;left:19%;top:47%;width:35%;height:6%;border-bottom:4px dashed #fff9;border-radius:50%;animation:stir .25s alternate infinite;pointer-events:none}@keyframes stir{to{transform:translateY(-5px) rotate(7deg)}}@keyframes capsule-fall{0%{transform:translateY(-180%);opacity:0}65%{transform:translateY(8%);opacity:1}85%{transform:translateY(-13%)}100%{transform:translateY(0)}}
+#reveal,#gallery{width:min(94vw,560px);max-height:92dvh;padding:22px 16px}#reveal .prize-art{width:100%;height:auto;aspect-ratio:3/1;max-height:none;margin:18px auto}#revealContent h2{font-size:23px}#revealContent p{font-size:12px;line-height:1.7}#reveal .primary{min-width:190px;padding:13px 18px}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:auto!important}#workNotes{width:min(94vw,600px);max-height:88dvh}.save-warning{max-width:90vw}.card h3{font-size:12px}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+
+/* Speech-bubble pointers replace the circular markers. */
+.step-arrow{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;overflow:visible}.step-arrow[hidden]{display:none}.step-arrow path{fill:#fff9ee;stroke:#ed8b28;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+
+/* Transparent/white capsules with colored rolled luggage tags. */
+.offering-pose{clip-path:polygon(59% 49%,84% 49%,84% 87%,55% 87%,55% 59%,59% 58%)}
+#ballChamber{position:absolute;left:12.5%;top:28.5%;width:48.5%;height:26.2%;clip-path:ellipse(50% 50% at 50% 50%);pointer-events:none;z-index:2}
+.portrait-ball{position:absolute;width:18%;aspect-ratio:1;border-radius:50%;border:1px solid #c5d2d59c;background:radial-gradient(ellipse at 25% 15%,#fff9,transparent 55%);transform:rotate(var(--spin));box-shadow:inset -2px -2px 5px #637b7b22,0 1px 2px #3737372b;overflow:hidden}
+.portrait-ball:after,#capsuleMotion:after{content:'';position:absolute;inset:48% 0 0;background:linear-gradient(110deg,#fff,#e4e8e6);border-top:1px solid #ccd3d2;border-radius:0 0 50% 50%;z-index:2}
+.portrait-ball:before,#capsuleMotion:before{content:'';position:absolute;left:13%;top:10%;width:30%;height:13%;border-radius:50%;background:#fffa;transform:rotate(-30deg);z-index:3}
+.tag-card{position:absolute;left:25%;top:15%;width:52%;height:70%;border-radius:24%/12%;background:var(--tag-color);color:var(--tag-accent);border:1px solid #5552;box-shadow:inset 3px 0 4px #fff5,inset -3px 0 3px #0003;overflow:hidden;transform:rotate(-18deg);display:flex;flex-direction:column;justify-content:center;text-align:center}
+.tag-card b{font-size:clamp(3px,.8vw,7px);font-weight:950;white-space:nowrap;letter-spacing:-.5px}.tag-card i{font:normal 3px sans-serif;background:#fff5;padding:2px 0;color:#555}
+.portrait-scene[data-step=waiting] .portrait-ball{animation:balls-tumble .22s ease-in-out alternate infinite;animation-delay:var(--delay)}
+@keyframes balls-tumble{to{transform:translate(var(--shift),-9px) rotate(calc(var(--spin) + 30deg))}}
+#capsuleMotion{width:7.8%;left:32.6%;top:74.7%;overflow:hidden;background:radial-gradient(circle at 28% 15%,#fff9,transparent 60%);box-shadow:inset -2px -2px 5px #6e818244,0 2px 4px #3334}
+#visualKnob{left:32.84%;top:60.29%;width:6.9%;height:4.07%;background-position:35.27% 62.85%;background-size:1449.28% 2457%;border-radius:0;clip-path:polygon(20% 0,80% 0,100% 24%,100% 80%,78% 100%,20% 100%,0 78%,0 22%);overflow:visible;z-index:3}
+.knob-coin{display:none;position:absolute;left:25%;top:0;width:50%;height:33%;overflow:hidden;z-index:2}.knob-coin img{display:block;width:100%;height:auto}
+.portrait-scene[data-step=turn] .knob-coin,.portrait-scene[data-step=waiting] .knob-coin{display:block}
+.step-tip{font-size:clamp(10px,2.8vw,14px);border-radius:18px;padding:6px 9px}.step-arrow path{stroke-width:1.5}
+
+/* Only the narrow silver wave handle turns; bezel, plate and coin stay fixed. */
+#knobRecess{position:absolute;left:33.3%;top:61.9%;width:4.8%;height:1.25%;background:linear-gradient(165deg,#bda89b,#9e8576 48%,#c4aa97);border-radius:45%;z-index:2;pointer-events:none}
+#visualKnob{clip-path:polygon(6% 54%,24% 49%,34% 43%,45% 44%,58% 51%,73% 51%,80% 47%,80% 60%,67% 65%,53% 61%,40% 56%,29% 57%,18% 62%,6% 65%);transform-origin:44% 54%;z-index:3}
+#insertedCoin{position:absolute;left:32.84%;top:60.29%;width:6.9%;height:4.07%;pointer-events:none;z-index:4}
+
+/* The inserted coin slides into the slot as the handle turns. */
+.portrait-scene[data-step=waiting] #insertedCoin .knob-coin img{animation:coin-enter-slot .65s .08s ease-in forwards;transform-origin:center bottom}
+@keyframes coin-enter-slot{0%{transform:translateY(0);opacity:1}80%{opacity:1}100%{transform:translateY(105%);opacity:0}}
+@media(prefers-reduced-motion:reduce){.portrait-scene[data-step=waiting] #insertedCoin .knob-coin img{transform:translateY(105%);opacity:0}}
+
+/* Straight print artwork inside the existing silver frame, behind the attendant. */
+.flat-poster-art{position:absolute;left:66.1%;top:32.9%;width:30.2%;height:22.55%;object-fit:fill;z-index:1;clip-path:polygon(0 0,100% 0,100% 100%,60% 100%,57% 92%,51% 85%,42% 80%,30% 76%,19% 77%,9% 80%,0 88%);pointer-events:none}
+.offering-pose{z-index:2}
+.flat-poster-art{z-index:2}.offering-pose{z-index:1}
+
+/* Restore the attendant above the complete poster, including her hat and hair. */
+.flat-poster-art{clip-path:none;z-index:2}
+.girl-foreground{position:absolute;inset:0;background:url('../shared-images/9dea8183de41793f.webp') center/100% 100%;z-index:3;pointer-events:none;clip-path:polygon(60% 54%,60% 52.5%,62% 51%,65% 50%,68% 49.4%,72% 49.3%,75% 49.8%,77.5% 51%,79% 52.5%,80% 54.5%,80% 56.5%,82% 59%,83% 64%,84% 87%,55% 87%,55% 59%,58% 57%)}
+.portrait-scene[data-step=coin] .girl-foreground{background-image:url('../shared-images/2d4b574cfde693a7.webp')}
+
+/* Smooth silhouette removes old poster fragments around the cap. */
+.girl-foreground{clip-path:url(#attendantMask)}
+
+/* Inline the small coin and explicitly restore its visible pre-turn state on phones. */
+#insertedCoin{z-index:6;overflow:visible}
+#insertedCoin .knob-coin{left:15%;top:-10%;width:70%;height:40%;overflow:hidden;line-height:0}
+#insertedCoin .knob-coin img{position:static;display:block;width:100%;height:auto;max-width:none;visibility:visible}
+.portrait-scene[data-step=turn] #insertedCoin .knob-coin img{transform:translateY(0);opacity:1;animation:none}
+
+/* Lettering scales with the rolled tag itself, identically on phone and desktop. */
+.tag-card{left:21%;top:10%;width:58%;height:76%;border-radius:18%/7%;display:block;box-shadow:inset 3px 0 4px #fff5,inset -3px 0 3px #0003}
+.tag-card svg{display:block;width:100%;height:100%;overflow:visible}
+
+.clear-records{display:block;margin:20px auto 0;padding:10px 16px;background:transparent;color:#91745d;font-size:12px;text-decoration:underline;text-underline-offset:3px}.clear-records:disabled{opacity:.45;cursor:default}#clearConfirm{width:min(90vw,390px);max-height:85dvh;padding:24px;border:1px solid #dfd2b9;border-radius:20px;background:#fffaf1;color:#43545c}#clearConfirm h2{font-size:20px;margin:0 0 12px}#clearConfirm p{font-size:13px;line-height:1.8}.clear-actions{display:flex;gap:12px;justify-content:flex-end;margin-top:20px}.clear-actions button{padding:10px 14px;border-radius:12px;background:#eee7dc}.clear-actions #confirmClear{background:#93694d;color:white}
+</style><style>
+/* Curved rolled fabric with an open coiled rim, italic brand and tiny name strip. */
+.rolled-tag{left:18%;top:8%;width:64%;height:80%;border:0;border-radius:48%/9%;background:transparent;box-shadow:none;overflow:hidden;transform:rotate(-18deg)}
+.rolled-tag svg{display:block;width:100%;height:100%;overflow:hidden}
+.portrait-ball:after,#capsuleMotion:after{background:linear-gradient(110deg,#fff,#edf0ee);border-top:1px solid #c5ccca}
+</style><style>
+.completion-surprise{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:24px;background:#fff8ecef;overflow:auto;text-align:center}.completion-surprise[hidden]{display:none}.completion-bubble{position:relative;padding:16px 24px;border:2px solid #ed982e;border-radius:26px;background:#fffdf7;color:#c86c18;font-size:clamp(23px,6vw,34px);font-weight:850;box-shadow:0 4px 20px #d28c2320}.completion-bubble:after{content:'';position:absolute;bottom:-9px;left:calc(50% - 8px);width:14px;height:14px;background:#fffdf7;border-bottom:2px solid #ed982e;border-right:2px solid #ed982e;transform:rotate(45deg)}.completion-bubu{display:block;width:min(50vw,220px);height:auto;max-height:43dvh;object-fit:contain;filter:drop-shadow(0 12px 10px #b0682325)}.completion-surprise p{font-size:13px!important;color:#8b7155;margin:0!important}.completion-dismiss{margin-top:8px;padding:12px 27px;border-radius:22px;background:#e79632;color:white;font-size:14px;font-weight:700}.celebrating .completion-bubu{animation:bubu-jump .8s cubic-bezier(.2,.7,.3,1) both}.celebrating .completion-bubble{animation:congrats-pop .5s .35s both}@keyframes bubu-jump{0%{opacity:0;transform:translateY(85px) scale(.55)}45%{opacity:1;transform:translateY(-16px) scale(1.05)}70%{transform:translateY(5px) scale(.98)}100%{opacity:1;transform:translateY(0) scale(1)}}@keyframes congrats-pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.celebrating .completion-bubu,.celebrating .completion-bubble{animation:none}}
+</style><style>
+/* A dedicated top-layer dialog survives closing the prize dialog on phones. */
+dialog.completion-surprise{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border:0;border-radius:0;box-sizing:border-box;background:#fff8ecef}dialog.completion-surprise:not([open]){display:none}dialog.completion-surprise::backdrop{background:#48351c66}
+</style><style>
+/* No orange outer focus circle on the two dialog close buttons. */
+#closeReveal,#closeGallery{outline:none;outline-offset:0}
+#closeReveal:focus-visible,#closeGallery:focus-visible{outline:none;box-shadow:inset 0 0 0 1px #74828a}
+</style><style>
+/* Reference rabbit, with raised hands, sits behind the counter edge. */
+.counter-rabbit-wall{position:absolute;left:60.04251%;top:19.86834%;width:15.1966%;height:10.77199%;background:url('../shared-images/f0d4e3357f8665d2.webp') center/100% 100% no-repeat;pointer-events:none;z-index:1}
+.counter-rabbit-raised{position:absolute;left:57.8%;top:20.3%;width:19.1%;height:10.27%;object-fit:contain;object-position:center bottom;pointer-events:none;z-index:2;clip-path:inset(0 0 0 0)}
+</style>
+<style>
+/* Updated strawberry artwork on the yellow wall fascia. */
+.wall-strawberry{position:absolute;left:18.490967%;top:8.378217%;width:11.264612%;height:11.370437%;background:url('../shared-images/a9a269ba4e4f84c2.webp') center/100% 100% no-repeat;pointer-events:none;z-index:2}
+</style>
+<style></style>
+<style>
+/* Returning from the completion dialog must not add an orange outer frame. */
+#reveal #again:focus,#reveal #again:focus-visible{outline:none;outline-offset:0}
+</style>
+<style>
+/* Keep records button has no orange outer focus frame. */
+#clearConfirm #cancelClear:focus,#clearConfirm #cancelClear:focus-visible{outline:none;outline-offset:0}
+</style>
+<style>
+/* Poster close button has no orange outer focus ring. */
+#posterDialog #closePoster,#posterDialog #closePoster:focus,#posterDialog #closePoster:focus-visible{outline:none;outline-offset:0}
+</style>
+<style>
+/* Cash register stands in front of the rabbit's raised hand. */
+.register-foreground{position:absolute;left:52.603613%;top:25.852783%;width:10.095643%;height:4.787552%;background:url('../shared-images/a0d25932a0f551aa.webp') center/100% 100% no-repeat;z-index:3;pointer-events:none;clip-path:polygon(12% 8%,67% 8%,70% 12%,70% 31%,67% 35%,45% 35%,45% 46%,89% 46%,94% 49%,94% 95%,5% 95%,5% 49%,8% 46%,32% 46%,32% 35%,12% 35%,10% 31%,10% 12%)}
+</style>
+<style>
+/* Bubu birthday cake replaces the menu's former cake illustration. */
+.menu-cake-clean{position:absolute;left:36.556855%;top:21.543986%;width:8.926674%;height:7.779773%;background:url('../shared-images/289e7b82a2def957.webp') center/100% 100% no-repeat;z-index:1;pointer-events:none}
+.menu-bubu-cake{position:absolute;left:36.556855%;top:22.202274%;width:8.6%;height:6.98%;object-fit:contain;z-index:2;pointer-events:none;clip-path:polygon(0 0,100% 0,100% 100%,0 90%)}
+</style>
+<style>
+/* B: capsule speech bubbles with compact tails. */
+.step-tip,#guide{border-radius:999px!important;padding:7px 13px!important;background:#fff9ee!important;border:1.5px solid #ed8b28!important;line-height:1.35!important;opacity:1}.completion-bubble{border-radius:999px!important}.completion-bubble:after{width:9px!important;height:9px!important;bottom:-6px!important}
+</style><style>
+.completion-bubble{position:relative;border:1.5px solid #ed8b28!important;padding:14px 24px!important;background:#fff9ee!important}.completion-bubble:after{content:"";position:absolute;left:calc(50% - 5px);bottom:-6px;width:9px;height:9px;background:#fff9ee;border-right:1.5px solid #ed8b28;border-bottom:1.5px solid #ed8b28;transform:rotate(45deg)}
+</style><style>
+/* Slightly more visible compact bubble tips. */
+.completion-bubble:after{width:12px!important;height:12px!important;bottom:-8px!important;left:calc(50% - 6px)!important}
+</style><style>
+.portrait-scene[data-step="waiting"] .step-arrow{display:none!important}
+</style></head><body>
+
+<main class="portrait-scene" id="portraitScene" aria-label="MOJO HOLIDAY 竖屏扭蛋房间"><div class="menu-cake-clean" aria-hidden="true"></div><img class="menu-bubu-cake" src="../shared-images/a02c1ae41b12e3f4.webp" alt="戴皇冠的卜卜生日蛋糕" decoding="async"><div class="register-foreground" aria-hidden="true"></div><div class="wall-strawberry" role="img" aria-label="草莓墙面装饰"></div><div class="counter-rabbit-wall" aria-hidden="true"></div><img class="counter-rabbit-raised" src="../shared-images/c103d119a4a61ac6.webp" alt="双手举起的兔子店员" decoding="async"><nav class="room-toolbar" aria-label="游戏菜单"><button class="work-notes-link" id="workNotesBtn" type="button" aria-haspopup="dialog" aria-controls="workNotes">作品说明</button><button id="galleryBtn">▦ <span>我的收藏</span> <b id="count">0 / 6</b></button><button id="soundBtn" aria-label="打开音效" aria-pressed="false">♪</button></nav><img class="flat-poster-art" src="../shared-images/12ab1d38511279ff.webp" alt="MOJO HOLIDAY 平面活动广告"><div class="offering-pose" id="offeringPose"></div><svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><clipPath id="attendantMask" clipPathUnits="objectBoundingBox"><path d="M 0.609989 0.523639 C 0.620616 0.507481 0.643996 0.497905 0.672689 0.495512 L 0.679065 0.492519 Q 0.690755 0.490126 0.700319 0.495512 C 0.743889 0.494913 0.776833 0.514662 0.785335 0.542789 Q 0.791711 0.553561 0.785335 0.558947 L 0.800213 0.573908 Q 0.827843 0.594853 0.825717 0.622382 L 0.835282 0.861759 L 0.553666 0.861759 L 0.551541 0.597846 L 0.586610 0.580491 Q 0.584485 0.568522 0.605739 0.555955 C 0.598300 0.553561 0.600425 0.536804 0.609989 0.523639 Z"/></clipPath></defs></svg><div class="girl-foreground" aria-hidden="true"></div><div id="knobRecess" aria-hidden="true"></div><div id="visualKnob" aria-hidden="true"></div><div id="insertedCoin" aria-hidden="true"><span class="knob-coin"><img src="../shared-images/d5944cc2d750c9c2.webp" alt=""></span></div><div id="capsuleMotion" aria-hidden="true"></div><button id="pickCoin" class="scene-hit" aria-label="向女孩领取扭蛋币"></button><button id="turnCoin" class="scene-hit" aria-label="投币或转动旋钮"></button><button id="takeCapsule" class="scene-hit" aria-label="打开扭蛋" hidden></button><button id="viewPoster" class="scene-hit" aria-label="放大广告牌"></button><button id="stepTip" class="step-tip" aria-live="polite"></button><svg id="stepArrow" class="step-arrow" aria-hidden="true"><path id="stepArrowPath"></path></svg><div id="ballChamber" aria-hidden="true"></div></main><div hidden aria-hidden="true" id="engineHooks"><div class="orientation-note">↻ 横过手机，进入完整的小房间</div><main class="room-page"><div class="room-viewport" id="roomViewport"><section class="room" id="room" aria-label="MOJO HOLIDAY 小展览房间"><div class="back-wall"></div><div class="left-wall"></div><div class="right-wall"></div><div class="room-floor"></div><div class="ceiling-edge"></div><div class="clean-floor" aria-hidden="true"><i class="floor-dot" style="left:24%;top:25%;width:30px;height:11px;--dot:#248b43"></i><i class="floor-dot" style="left:85%;top:25%;width:20px;height:8px;--dot:#efca25"></i><i class="floor-dot" style="left:9%;top:48%;width:25px;height:10px;--dot:#e84636"></i><i class="floor-dot" style="left:18%;top:73%;width:32px;height:18px;--dot:#dc4335"></i><i class="floor-dot" style="left:80%;top:82%;width:42px;height:22px;--dot:#247d4c"></i><i class="floor-dot" style="left:34%;top:94%;width:48px;height:26px;--dot:#e7be2b"></i><i class="floor-dot" style="left:1%;top:88%;width:38px;height:25px;--dot:#236f44"></i><span class="floor-gift gift-left"></span><span class="floor-gift gift-right"></span></div><div class="wall-title"></div><div class="framed-gallery"><figure class="poster-frame" aria-label="上海 MOJO HOLIDAY"><div class="poster-crop"></div></figure><figure class="poster-frame" aria-label="南京 MOJO HOLIDAY"><div class="poster-crop"></div></figure><figure class="poster-frame" aria-label="拥抱公园"><div class="poster-crop"></div></figure><figure class="poster-frame" aria-label="广州 MOJO HOLIDAY"><div class="poster-crop"></div></figure><figure class="poster-frame" aria-label="郑州 MOJO HOLIDAY"><div class="poster-crop"></div></figure></div><div class="rabbit-cashier"></div><div class="counter-top-surface" aria-hidden="true"></div><div class="counter-register"></div><div class="counter-cake"></div><div class="counter-menu-display"></div><div class="mascot-position" aria-label="左侧墙角的橙色大手办"><span class="mascot-shadow"></span></div><div class="machine-position"><div class="machine" id="machine"><div class="shadow"></div><div class="pedestal"><div class="panel"><div class="knob-assembly" id="knobAssembly"><button class="coin-slot" id="coinSlot" aria-label="将扭蛋币放入金属旋钮上的凹槽" disabled><span></span></button><button id="knob" aria-label="投币后点击旋钮，转一圈抽取扭蛋"><span class="handle"></span></button></div></div><div class="service"><span></span></div><button class="hatch" id="hatch" aria-label="取出扭蛋" disabled><span class="drop-ball" id="dropBall"><i class="capsule-content"></i></span></button><div class="foot"></div></div><div class="globe"><div class="top-rim"></div><div class="stem"></div><div class="mixer"></div><div id="balls"></div><div class="glass-shine"></div><div class="equator"></div></div></div></div><div class="sign-position"><button class="sign-board" id="posterBtn" aria-label="放大查看原版活动广告"></button><div class="sign-pole"></div><div class="sign-base"></div></div><div class="staff-station"><span class="staff-ground-shadow"></span><button class="staff-giver" id="coinBtn" aria-label="向店员领取一枚扭蛋币"><span id="staffImage"></span><span class="staff-coin-label" id="coinLabel" role="status" aria-live="polite">领取一枚扭蛋币</span></button></div></section><button class="scene-touch-target" id="knobTouch" aria-label="点击旋钮投币或转动"></button><button class="scene-touch-target" id="hatchTouch" aria-label="打开掉落的扭蛋"></button></div></main>
+</div><p id="saveStatus" class="save-warning" role="status" hidden></p>
+<dialog id="posterDialog"><button class="close" id="closePoster" aria-label="关闭广告">×</button><img src="../shared-images/12ab1d38511279ff.webp" alt="MOJO HOLIDAY 活动广告原图"></dialog><dialog id="reveal"><button class="close" id="closeReveal" aria-label="关闭">×</button><div id="revealContent"></div></dialog><dialog id="gallery"><div class="gallery-head"><div><small>YOUR LITTLE TREASURES</small><h2>我的扭蛋收藏 <span id="galleryCount"></span></h2></div><button class="close" id="closeGallery" aria-label="关闭收藏">×</button></div><p class="gallery-sub">全六款 · 每次独立抽取，每款概率均为 1/6。</p><div class="progress"><i id="progress"></i></div><div id="grid"></div><p class="gallery-foot" id="total"></p><button id="clearCollection" class="clear-records" type="button">清空记录</button></dialog><dialog id="workNotes" aria-labelledby="workNotesTitle"><div class="work-notes-head"><h2 id="workNotesTitle">作品说明</h2><button class="work-notes-close" id="closeWorkNotes" type="button" aria-label="关闭作品说明" autofocus>×</button></div><div class="work-notes-body">
+<p class="work-notes-intro">这是一个出于喜爱而制作的个人非官方互动体验作品，供免费体验与交流。</p>
+<section><h3>非官方作品</h3><p>本作品与 STAYREAL 及相关品牌、权利人不存在隶属、合作、赞助或背书关系。页面中出现的品牌名称与标识仅用于说明创作所参考的主题，不表示官方认可。</p></section>
+<section><h3>品牌与素材权属</h3><p>STAYREAL、MOJO HOLIDAY 及相关名称、商标、标识、角色、商品设计、广告与美术素材的权利归各自权利人所有。本作品参考了品牌实体展陈、商品及所提供的图片，部分场景和图像经过数字重绘、编辑或 AI 辅助制作，不代表这些原有设计由本作品创作者原创。</p><p>本说明不构成品牌授权或素材使用许可。请勿将本作品中的品牌、角色或图片视为可自由商用的素材；本作品不支持任何转载、改编或商业使用的行为。</p></section>
+<section><h3>免费模拟体验</h3><p>本游戏免费游玩，不设置充值、真实投币、商品销售或实物兑换。扭蛋币、扭蛋、行李牌与收藏记录均为虚拟游戏内容，不产生真实订单或实物奖品。广告牌保留参考图片中的价格、营业时间与活动文字，仅用于场景展示，不是本游戏的收费标准、活动承诺或现实营业信息。</p><p>游戏共六款虚拟行李牌，每次独立随机抽取，每款概率均为 1/6；结果可能重复，收集齐全没有次数保证。</p></section>
+<section><h3>存档与隐私</h3><p>游戏无需注册或登录，收藏与进度保存在当前设备、当前浏览器的本地存储中，不提供跨设备同步。清除浏览器数据、更换浏览器或使用隐私浏览模式可能导致进度丢失。</p><p>本游戏本身不要求提供姓名、电话或支付信息。若通过线上托管网址访问，托管服务可能记录访问所需的技术日志，其处理方式以相应服务的隐私政策为准。</p></section>
+<section><h3>反馈与权利沟通</h3><p>如对素材使用、权利归属或页面内容有疑问或异议，请通过分享此链接的发布者联系作品维护者，以便核实并及时修改或移除相关内容。</p></section>
+</div></dialog><dialog id="clearConfirm" aria-labelledby="clearTitle"><h2 id="clearTitle">清空收藏记录？</h2><p>将删除当前浏览器中六款行李牌的收藏数量和抽取次数，无法撤销。正在进行的扭蛋不会被中断。</p><div class="clear-actions"><button id="cancelClear" autofocus>保留记录</button><button id="confirmClear">确认清空</button></div></dialog><script>(()=>{
+const button=document.getElementById('workNotesBtn');
+const dialog=document.getElementById('workNotes');
+const close=document.getElementById('closeWorkNotes');
+button.addEventListener('click',()=>{if(!dialog.open)dialog.showModal();});
+close.addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{
+ if(event.target!==dialog)return;
+ const rect=dialog.getBoundingClientRect();
+ if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dialog.close();
+});
+dialog.addEventListener('close',()=>button.focus({preventScroll:true}));
+})();
+</script><script>(()=>{
+const $=id=>document.getElementById(id),scene=$('portraitScene'),tip=$('stepTip'),arrow=$('stepArrow');let step='coin';
+const labels={coin:'领取扭蛋币',insert:'点这里投币',turn:'点击旋钮 ↻',waiting:'正在出蛋…',capsule:'点击扭蛋，打开惊喜'};
+window.updateGameGuide=({phase,coin,pending})=>{
+ step=phase==='turning'?'waiting':phase==='ready'?'capsule':coin==='held'?'insert':coin==='inserted'?'turn':'coin';
+ scene.dataset.step=step;
+ if(pending&&window.PRIZES){const p=window.PRIZES.find(p=>p.id===pending);if(p)$('capsuleMotion').innerHTML=capsuleTag(p);}tip.textContent=labels[step];tip.disabled=step==='waiting';
+ $('pickCoin').disabled=step!=='coin';$('takeCapsule').hidden=step!=='capsule';
+ $('turnCoin').disabled=!['insert','turn'].includes(step);
+ tip.style.left=step==='coin'?'44%':'43%';tip.style.top=step==='coin'?'53%':step==='capsule'?'76%':'61%';
+ arrow.hidden=step==='waiting';
+ requestAnimationFrame(placeArrow);
+ $('turnCoin').setAttribute('aria-label',step==='insert'?'将扭蛋币投入旋钮':'转动旋钮一圈');
+};
+function placeArrow(){
+ const r=scene.getBoundingClientRect(),t=tip.getBoundingClientRect();
+ if(!r.width||!r.height)return;
+ arrow.setAttribute('viewBox',`0 0 ${r.width} ${r.height}`);
+ const end={x:r.width*(step==='coin'?.582:.392),y:r.height*(step==='coin'?.591:step==='capsule'?.756:.61)};
+ let box=tip.getBoundingClientRect();const nearest=()=>({x:Math.max(box.left-r.left+12,Math.min(end.x,box.right-r.left-12)),y:Math.max(box.top-r.top+5,Math.min(end.y,box.bottom-r.top-5))});let edge=nearest(),dx=end.x-edge.x,dy=end.y-edge.y,len=Math.hypot(dx,dy);if(len>22){tip.style.left=(box.left-r.left+dx*(len-18)/len)+'px';tip.style.top=(box.top-r.top+box.height/2+dy*(len-18)/len)+'px';box=tip.getBoundingClientRect();edge=nearest();}dx=end.x-edge.x;dy=end.y-edge.y;len=Math.hypot(dx,dy)||1;const nx=-dy/len*6,ny=dx/len*6;const a={x:edge.x+nx,y:edge.y+ny},b={x:edge.x-nx,y:edge.y-ny};
+ $('stepArrowPath').setAttribute('d',`M ${a.x} ${a.y} L ${end.x} ${end.y} L ${b.x} ${b.y}`);
+}
+window.addEventListener('resize',()=>requestAnimationFrame(placeArrow));
+if(window.ResizeObserver)new ResizeObserver(()=>requestAnimationFrame(placeArrow)).observe(scene);
+$('pickCoin').onclick=()=>$('coinBtn').click();
+$('turnCoin').onclick=()=>{if(step==='insert')$('coinSlot').click();else if(step==='turn')$('knob').click();};
+$('takeCapsule').onclick=()=>$('hatch').click();
+tip.onclick=()=>{if(step==='coin')$('pickCoin').click();else if(step==='capsule')$('takeCapsule').click();else $('turnCoin').click();};
+window.animatePortraitTurn=()=>{$('visualKnob').animate([{transform:'rotate(0deg)'},{transform:'rotate(360deg)'}],{duration:1000,easing:'ease-in-out'});};
+$('viewPoster').onclick=()=>$('posterDialog').showModal();$('closePoster').onclick=()=>$('posterDialog').close();
+$('posterDialog').addEventListener('click',e=>{if(e.target!==$('posterDialog'))return;const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();});
+let rollSerial=0;
+function capsuleTag(p){const uid='roll-'+(++rollSerial);return `<span class="tag-card rolled-tag" style="--tag-color:${p.color};--tag-accent:${p.accent}"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${uid}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".32"/><stop offset=".23" stop-color="#fff" stop-opacity=".12"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient></defs><path d="M1 12 Q50 -4 99 12 L99 126 Q50 145 1 126Z" fill="${p.color}"/><ellipse cx="50" cy="12" rx="48" ry="11" fill="${p.color}" stroke="#0004" stroke-width="2"/><ellipse cx="50" cy="12" rx="35" ry="7" fill="#0006"/><ellipse cx="50" cy="12" rx="25" ry="4" fill="none" stroke="#ffffff55" stroke-width="2"/><path d="M0 74 Q50 86 100 74 L100 108 Q50 121 0 108Z" fill="#fff1cc"/><path d="M3 78 Q50 90 97 78 M3 104 Q50 117 97 104" fill="none" stroke="#746d5955" stroke-width="1" stroke-dasharray="2 2"/><g transform="translate(1 27) skewX(-12) scale(.95 1.11)" fill="${p.accent}" fill-rule="evenodd" stroke="${p.accent}" stroke-width=".25"><path transform="translate(0 0)" d="M25 0H7L0 7V17L7 22H16V27H0V36H19L26 29V19L19 14H10V9H25Z"/><path transform="translate(26.5 0)" d="M0 0H26V9H18V36H8V9H0Z"/><path transform="translate(53 0)" d="M8 0H20L28 36H18L17 29H10L8 36H-2ZM12 9L11 21H16L14 9Z"/><path transform="translate(79.5 0)" d="M-2 0H9L14 12L20 0H31L19 23V36H9V23Z"/><path transform="translate(106 0)" d="M0 0H18L26 7V19L20 24L28 36H16L9 24V36H0ZM9 8V16H16V8Z"/><path transform="translate(132.5 0)" d="M0 0H25V9H10V14H23V22H10V27H25V36H0Z"/><path transform="translate(159 0)" d="M8 0H20L28 36H18L17 29H10L8 36H-2ZM12 9L11 21H16L14 9Z"/><path transform="translate(185.5 0)" d="M0 0H10V27H25V36H0Z"/></g><text x="12" y="97" fill="${p.accent}" font-family="Arial,sans-serif" font-style="italic" font-size="7" font-weight="700">NAME</text><text x="64" y="100" fill="${p.accent}" font-family="Arial,sans-serif" font-size="6">PHONE</text><path d="M1 12 Q50 -4 99 12 L99 126 Q50 145 1 126Z" fill="url(#${uid})"/><path d="M3 126 Q50 142 97 126 M7 128 Q50 139 93 128" fill="none" stroke="#0004" stroke-width="2"/></svg></span>`;}
+window.addEventListener('DOMContentLoaded',()=>{
+ const chamber=$('ballChamber');
+ for(let i=0;i<26;i++){
+ const p=window.PRIZES[i%6],ball=document.createElement('span');ball.className='portrait-ball';
+ const row=Math.floor(i/7),col=i%7;
+ ball.style.cssText=`left:${8+col*11.5+(row%2)*3}%;top:${65+row*5.5}%;--spin:${i*61%180-90}deg;--shift:${i%2?7:-7}px;--delay:-${i*.09}s`;
+ ball.innerHTML=capsuleTag(p);chamber.append(ball);
+ }
+});
+// Warm each small prize image so opening a capsule does not start a cold download.
+window.addEventListener('load',()=>{let i=0;function next(){const p=window.PRIZES?.[i++];if(!p)return;const im=new Image();im.onload=im.onerror=()=>setTimeout(next,150);im.src=p.image;}setTimeout(next,500);});
+})();
+</script><script>// Six equal-probability variants. Stable IDs preserve existing collections.
+window.PRIZES = [
+  {
+    "id": "mojo-01",
+    "name": "黄色款",
+    "color": "#ffd630",
+    "accent": "#303030",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/b35ff35e224f9297.webp"
+  },
+  {
+    "id": "mojo-02",
+    "name": "红色款",
+    "color": "#f34755",
+    "accent": "#5baee1",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/5285ebafe24f1ab5.webp"
+  },
+  {
+    "id": "mojo-03",
+    "name": "紫色款",
+    "color": "#7270c7",
+    "accent": "#d1e943",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/f831bdaa82757f06.webp"
+  },
+  {
+    "id": "mojo-04",
+    "name": "深蓝色款",
+    "color": "#23374f",
+    "accent": "#f36570",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/2077713ef8e482eb.webp"
+  },
+  {
+    "id": "mojo-05",
+    "name": "橘色款",
+    "color": "#f1843d",
+    "accent": "#92ce62",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/039a4689406f1c5a.webp"
+  },
+  {
+    "id": "mojo-06",
+    "name": "白色款",
+    "color": "#f3ead5",
+    "accent": "#ed8ca8",
+    "weight": 1,
+    "description": "MOJO HOLIDAY 多彩旅程便携行李吊牌",
+    "image": "../shared-images/0d7be82e1f4b6405.webp"
+  }
+];
+window.prizeArt = p => `<img src="${p.image}" alt="${p.name}行李牌A面和B面展示图" style="width:100%;height:100%;object-fit:contain">`;
+</script><script>(()=>{'use strict';
+const $=id=>document.getElementById(id),KEY='capsule-landscape-preview-v1';let state={counts:{},total:0,pending:null,coin:'none',completionSeen:false},phase='idle',sound=false,audio;
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.counts&&typeof s.counts==='object'){for(const p of PRIZES)state.counts[p.id]=Math.max(0,Math.floor(Number(s.counts[p.id])||0));state.total=Object.values(state.counts).reduce((a,b)=>a+b,0);state.pending=PRIZES.some(p=>p.id===s.pending)?s.pending:null;state.coin=['held','inserted'].includes(s.coin)?s.coin:'none';state.completionSeen=s.completionSeen===true;}}catch{}
+let completionQueued=false;
+function queueCompletion(){
+ if(completionQueued||state.completionSeen||!PRIZES.every(p=>state.counts[p.id]>0))return;
+ completionQueued=true;
+ setTimeout(()=>{
+ completionQueued=false;
+ if(state.completionSeen||!PRIZES.every(p=>state.counts[p.id]>0))return;
+ if(window.showCompletionSurprise?.()===true){state.completionSeen=true;save();}
+ },650);
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch{$('saveStatus').textContent='浏览器未允许存档，本次可继续试玩';$('saveStatus').hidden=false;}}
+function tone(f=520){if(!sound)return;try{audio??=new(window.AudioContext||window.webkitAudioContext)();audio.resume();const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(f,audio.currentTime);g.gain.setValueAtTime(.06,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.2);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.21);}catch{}}
+for(let i=0;i<26;i++){const row=Math.floor(i/7),col=i%7,p=PRIZES[i%PRIZES.length],b=document.createElement('div');b.className='capsule';b.style.cssText=`left:${15+col*44+(row%2)*13}px;top:${210+row*31}px;--r:${i*51}deg;--dx:${i%2?16:-16}px;--delay:-${i*.07}s;--tag-bg:${p.color};--tag-ink:${p.accent}`;b.innerHTML='<i class="capsule-content">STAYREAL</i>';$('balls').append(b);}
+function coinUI(){
+const offering=phase==='idle'&&state.coin==='none';
+$('staffImage').src=offering?'assets/coin-staff.webp':'assets/coin-staff-idle.webp';
+$('staffImage').alt=offering?'举着银色扭蛋币的女生店员':'双手自然下垂、已递出扭蛋币的女生店员';
+$('coinBtn').disabled=phase!=='idle'||state.coin==='inserted';$('coinBtn').draggable=phase==='idle'&&state.coin==='held';
+$('coinLabel').textContent=phase==='turning'?'正在出蛋…':phase==='ready'?'点击扭蛋查看惊喜':state.coin==='none'?'领取一枚扭蛋币':state.coin==='held'?'点击扭蛋机金属旋钮上的投币口':'点击旋钮转一圈';
+$('coinSlot').disabled=phase!=='idle'||state.coin!=='held';$('coinSlot').classList.toggle('accepting',phase==='idle'&&state.coin==='held');$('coinSlot').classList.toggle('loaded',state.coin==='inserted');
+$('coinBtn').classList.toggle('held',state.coin==='held');
+window.updateGameGuide?.({phase,coin:state.coin,pending:state.pending});
+if(phase==='idle'){$('knob').disabled=false;}
+}
+function collectCoin(){if(phase!=='idle'||state.coin!=='none')return;state.coin='held';save();coinUI();tone(640);}
+function insertCoin(){if(phase!=='idle'||state.coin!=='held')return;state.coin='inserted';save();coinUI();tone(700);}
+function choose(){return PRIZES[Math.floor(Math.random()*PRIZES.length)];}
+function styleCapsule(id){const p=PRIZES.find(p=>p.id===state.pending);if(p)$(id).style.cssText=`--tag-bg:${p.color};--tag-ink:${p.accent}`;}
+function ready(){phase='ready';coinUI();styleCapsule('dropBall');$('dropBall').innerHTML='<i class="capsule-content">STAYREAL</i>';$('machine').classList.remove('mixing');$('hatch').classList.add('ready');$('hatch').disabled=false;tone(760);}
+function draw(){if(phase!=='idle')return;if(state.coin!=='inserted'){coinUI();return;}phase='turning';state.pending=choose().id;state.coin='none';save();coinUI();$('knob').disabled=true;$('machine').classList.add('mixing');window.animatePortraitTurn?.();$('knobAssembly').animate([{transform:'rotate(0deg)'},{transform:'rotate(360deg)'}],{duration:1000,easing:'ease-in-out',fill:'none'});tone(380);setTimeout(()=>tone(460),350);setTimeout(ready,1500);}
+function take(){if(phase!=='ready')return;phase='opening';open();$('reveal').showModal();}
+function update(){queueCompletion();$('clearCollection').disabled=state.total===0;let n=PRIZES.filter(p=>state.counts[p.id]>0).length;$('count').textContent=`${n} / ${PRIZES.length}`;$('galleryCount').textContent=`${n} / ${PRIZES.length}`;$('progress').style.width=`${n/PRIZES.length*100}%`;$('total').textContent=`已开启 ${state.total} 颗扭蛋 · ${n===PRIZES.length?'六款已集齐！':'每款概率 1/6 · 重复款保留数量'}`;$('grid').innerHTML=PRIZES.map(p=>{let c=state.counts[p.id]||0;return `<article class="card ${c?'':'locked'}"><span class="qty">${c?'× '+c:'未遇见'}</span>${prizeArt(p)}<h3>${p.name}</h3><small>概率 1/6 · 约16.67%</small></article>`}).join('');}
+function open(){if(phase!=='opening'||!state.pending)return;const p=PRIZES.find(p=>p.id===state.pending),fresh=!state.counts[p.id];state.counts[p.id]=(state.counts[p.id]||0)+1;state.total++;state.pending=null;save();phase='revealed';update();tone(880);setTimeout(()=>tone(1100),140);$('revealContent').innerHTML=`<small>${fresh?'首次收集':'再次抽中'}</small><div class="prize-art">${prizeArt(p)}</div><span class="badge">概率 1/6 · ${fresh?'首次获得':'已拥有 × '+state.counts[p.id]}</span><h2>${p.name}</h2><p>${p.description}<br>已经放进你的收藏图鉴啦。</p><button class="primary" id="again">再转一次 <span>↻</span></button><p><button id="seeCollection" style="background:none;text-decoration:underline">去看看我的收藏</button></p>`;$('again').onclick=()=>{$('reveal').close();reset();$('coinBtn').focus();};$('seeCollection').onclick=()=>{$('reveal').close();$('gallery').showModal();};}
+function reset(){phase='idle';$('hatch').classList.remove('ready');$('hatch').disabled=true;coinUI();}
+$('reveal').addEventListener('close',()=>{if(phase==='revealed')reset();});
+$('closeReveal').onclick=()=>$('reveal').close();$('closeGallery').onclick=()=>$('gallery').close();$('galleryBtn').onclick=()=>{update();$('gallery').showModal();};
+$('coinBtn').onclick=collectCoin;$('coinSlot').onclick=insertCoin;
+$('coinBtn').ondragstart=e=>{if(phase!=='idle'||state.coin!=='held'){e.preventDefault();return;}e.dataTransfer.setData('text/plain','stayreal-coin');e.dataTransfer.effectAllowed='move';};
+$('coinSlot').ondragover=e=>{if(phase==='idle'&&state.coin==='held'){e.preventDefault();e.dataTransfer.dropEffect='move';}};
+$('coinSlot').ondrop=e=>{e.preventDefault();if(e.dataTransfer.getData('text/plain')==='stayreal-coin')insertCoin();};
+$('hatch').onclick=take;$('knob').onclick=draw;
+$('soundBtn').onclick=()=>{sound=!sound;$('soundBtn').setAttribute('aria-pressed',sound);$('soundBtn').setAttribute('aria-label',sound?'关闭音效':'打开音效');$('soundBtn').textContent=sound?'♫':'♪';tone();};
+$('clearCollection').onclick=()=>$('clearConfirm').showModal();
+$('cancelClear').onclick=()=>$('clearConfirm').close();
+$('confirmClear').onclick=()=>{state.counts={};state.total=0;state.completionSeen=false;save();update();$('clearConfirm').close();$('clearCollection').focus();};
+update();if(state.pending){state.coin='none';$('knob').disabled=true;coinUI();ready();}else coinUI();
+})();
+</script><script>(()=>{
+let panel;
+window.showCompletionSurprise=()=>{
+ const reveal=document.getElementById('reveal');
+ if(!panel){
+ panel=document.createElement('dialog');panel.className='completion-surprise';panel.setAttribute('aria-label','六款已集齐');panel.setAttribute('aria-live','polite');
+ panel.innerHTML=`<div class="completion-bubble" role="status">恭喜！集齐啦！</div><img class="completion-bubu" src="../shared-images/1fcfe05897be4b5b.webp" alt="跳出来庆祝的卜卜"><p>六款小惊喜，全部遇见了！</p><button type="button" class="completion-dismiss">开心收下</button>`;
+ document.body.append(panel);
+ panel.querySelector('button').onclick=()=>{panel.close();document.getElementById('again')?.focus();};
+ panel.addEventListener('close',()=>panel.hidden=true);
+ }
+ panel.hidden=false;
+ if(!panel.open)panel.showModal();
+ // Restart the pop-in animation for a new collection after the user clears records.
+ panel.classList.remove('celebrating');void panel.offsetWidth;panel.classList.add('celebrating');
+ panel.querySelector('button').focus({preventScroll:true});
+ return true;
+};
+})();
+</script></body></html>
