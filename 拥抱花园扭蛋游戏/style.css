@@ -44,3 +44,5 @@
 [data-phase=turn] #insertedCoin,[data-phase=waiting] #insertedCoin{display:block}
 [data-phase=waiting] #insertedCoin img{animation:swallow .5s .1s forwards}
 
+
+#turnKnob{height:8.24%;aspect-ratio:auto}#turnKnob .knob-fixed,#turnKnob #gardenWave{display:block;visibility:visible;opacity:1}
